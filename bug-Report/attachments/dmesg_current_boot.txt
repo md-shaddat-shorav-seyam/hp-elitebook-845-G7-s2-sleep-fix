@@ -1,0 +1,1880 @@
+Dec 15 07:14:36 fedora kernel: Linux version 7.3.3-200.fc44.x86_64 (mockbuild@cd6d75db7c514cf6940be3dfff8b191e) (gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3), GNU ld version 2.46.1-1.fc44) #1 SMP PREEMPT_DYNAMIC Fri Nov  6 20:34:09 UTC 2026
+Dec 15 07:14:36 fedora kernel: Command line: BOOT_IMAGE=(hd0,gpt7)/vmlinuz-7.3.3-200.fc44.x86_64 root=UUID=df901879-1719-4e1e-9de0-dd5bddd0b328 ro rootflags=subvol=root rhgb quiet
+Dec 15 07:14:36 fedora kernel: BIOS-provided physical RAM map:
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x0000000000000000-0x000000000009efff]  System RAM
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x000000000009f000-0x000000000009ffff]  device reserved
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [gap 0x00000000000a0000-0x00000000000fffff]
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x0000000000100000-0x0000000009efffff]  System RAM
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x0000000009f00000-0x0000000009f0cfff]  ACPI NVS
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x0000000009f0d000-0x00000000b207dfff]  System RAM
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000b207e000-0x00000000b3a7dfff]  device reserved
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000b3a7e000-0x00000000b417dfff]  ACPI NVS
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000b417e000-0x00000000b41fdfff]  ACPI data
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000b41fe000-0x00000000c7ffffff]  System RAM
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000c8000000-0x00000000cbffffff]  device reserved
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [gap 0x00000000cc000000-0x00000000ceffffff]
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000cf000000-0x00000000cfffffff]  device reserved
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [gap 0x00000000d0000000-0x00000000fcffffff]
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000fd000000-0x00000000fd0fffff]  device reserved
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [gap 0x00000000fd100000-0x00000000fed7ffff]
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000fed80000-0x00000000fed80fff]  device reserved
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [gap 0x00000000fed81000-0x00000000fedf0fff]
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x00000000fedf1000-0x00000000fedf1fff]  device reserved
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [gap 0x00000000fedf2000-0x00000000ffffffff]
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x0000000100000000-0x000000040f33ffff]  System RAM
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x000000040f340000-0x000000042fffffff]  device reserved
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [gap 0x0000000430000000-0x000000fcffffffff]
+Dec 15 07:14:36 fedora kernel: BIOS-e820: [mem 0x000000fd00000000-0x000000fd01ffffff]  device reserved
+Dec 15 07:14:36 fedora kernel: NX (Execute Disable) protection: active
+Dec 15 07:14:36 fedora kernel: APIC: Static calls initialized
+Dec 15 07:14:36 fedora kernel: efi: EFI v2.7 by HP
+Dec 15 07:14:36 fedora kernel: efi: ACPI=0xb41fd000 ACPI 2.0=0xb41fd014 SMBIOS=0xb3350000 SMBIOS 3.0=0xb334e000 ESRT=0xb334c118 TPMFinalLog=0xb3ee8000 MEMATTR=0xadfdb698 MOKvar=0xb32cb000 RNG=0xb41de018 TPMEventLog=0xb4198018 
+Dec 15 07:14:36 fedora kernel: random: crng init done
+Dec 15 07:14:36 fedora kernel: efi: Remove mem53: MMIO range=[0xfd000000-0xfd0fffff] (1MB) from e820 map
+Dec 15 07:14:36 fedora kernel: e820: remove [mem 0xfd000000-0xfd0fffff] device reserved
+Dec 15 07:14:36 fedora kernel: efi: Not removing mem54: MMIO range=[0xfed80000-0xfed80fff] (4KB) from e820 map
+Dec 15 07:14:36 fedora kernel: efi: Not removing mem55: MMIO range=[0xfedf1000-0xfedf1fff] (4KB) from e820 map
+Dec 15 07:14:36 fedora kernel: efi: Remove mem57: MMIO range=[0xfd00000000-0xfd01ffffff] (32MB) from e820 map
+Dec 15 07:14:36 fedora kernel: e820: remove [mem 0xfd00000000-0xfd01ffffff] device reserved
+Dec 15 07:14:36 fedora kernel: secureboot: Secure boot disabled
+Dec 15 07:14:36 fedora kernel: DMI: SMBIOS 3.2.0 present.
+Dec 15 07:14:36 fedora kernel: DMI: HP HP EliteBook 845 G7 Notebook PC/8760, BIOS S77 Ver. 01.25.00 06/08/2026
+Dec 15 07:14:36 fedora kernel: DMI: Memory slots populated: 1/2
+Dec 15 07:14:36 fedora kernel: tsc: Fast TSC calibration using PIT
+Dec 15 07:14:36 fedora kernel: tsc: Detected 2095.992 MHz processor
+Dec 15 07:14:36 fedora kernel: e820: update [mem 0x00000000-0x00000fff] System RAM ==> device reserved
+Dec 15 07:14:36 fedora kernel: e820: remove [mem 0x000a0000-0x000fffff] System RAM
+Dec 15 07:14:36 fedora kernel: last_pfn = 0x40f340 max_arch_pfn = 0x400000000
+Dec 15 07:14:36 fedora kernel: MTRR map: 7 entries (4 fixed + 3 variable; max 21), built from 9 variable MTRRs
+Dec 15 07:14:36 fedora kernel: x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+Dec 15 07:14:36 fedora kernel: last_pfn = 0xc8000 max_arch_pfn = 0x400000000
+Dec 15 07:14:36 fedora kernel: esrt: Reserving ESRT space from 0x00000000b334c118 to 0x00000000b334c1a0.
+Dec 15 07:14:36 fedora kernel: Using GB pages for direct mapping
+Dec 15 07:14:36 fedora kernel: secureboot: Secure boot disabled
+Dec 15 07:14:36 fedora kernel: RAMDISK: [mem 0x9d71e000-0xa21d5fff]
+Dec 15 07:14:36 fedora kernel: File kernel/firmware/acpi/ssdt_fix_tpos.aml exceeding MAX_CPIO_FILE_NAME [18]
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT ACPI table found in initrd [kernel/firmware/acpi/ssdt_fix_tpos.aml][0x2c]
+Dec 15 07:14:36 fedora kernel: modified physical RAM map:
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x0000000000000000-0x0000000000000fff]  device reserved
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x0000000000001000-0x000000000009efff]  System RAM
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x000000000009f000-0x000000000009ffff]  device reserved
+Dec 15 07:14:36 fedora kernel: modified: [gap 0x00000000000a0000-0x00000000000fffff]
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x0000000000100000-0x0000000009efffff]  System RAM
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x0000000009f00000-0x0000000009f0cfff]  ACPI NVS
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x0000000009f0d000-0x00000000b207dfff]  System RAM
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000b207e000-0x00000000b3a7dfff]  device reserved
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000b3a7e000-0x00000000b417dfff]  ACPI NVS
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000b417e000-0x00000000b41fdfff]  ACPI data
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000b41fe000-0x00000000c7ffefff]  System RAM
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000c7fff000-0x00000000c7fff02b]  ACPI NVS
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000c7fff02c-0x00000000c7ffffff]  System RAM
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000c8000000-0x00000000cbffffff]  device reserved
+Dec 15 07:14:36 fedora kernel: modified: [gap 0x00000000cc000000-0x00000000ceffffff]
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000cf000000-0x00000000cfffffff]  device reserved
+Dec 15 07:14:36 fedora kernel: modified: [gap 0x00000000d0000000-0x00000000fed7ffff]
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000fed80000-0x00000000fed80fff]  device reserved
+Dec 15 07:14:36 fedora kernel: modified: [gap 0x00000000fed81000-0x00000000fedf0fff]
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x00000000fedf1000-0x00000000fedf1fff]  device reserved
+Dec 15 07:14:36 fedora kernel: modified: [gap 0x00000000fedf2000-0x00000000ffffffff]
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x0000000100000000-0x000000040f33ffff]  System RAM
+Dec 15 07:14:36 fedora kernel: modified: [mem 0x000000040f340000-0x000000042fffffff]  device reserved
+Dec 15 07:14:36 fedora kernel: ACPI: Early table checksum verification disabled
+Dec 15 07:14:36 fedora kernel: ACPI: RSDP 0x00000000B41FD014 000024 (v02 HPQOEM)
+Dec 15 07:14:36 fedora kernel: ACPI: XSDT 0x00000000B41A4228 00016C (v01 HPQOEM SLIC-BPC 00000001      01000013)
+Dec 15 07:14:36 fedora kernel: ACPI: FACP 0x00000000B41E6000 00010C (v05 HPQOEM SLIC-BPC 00000001 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: DSDT 0x00000000B41CA000 013BC0 (v02 HPQOEM 8760     00000000 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: FACS 0x00000000B3ED2000 000040
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41FB000 0002D7 (v01 HP     NVTEC    00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41FA000 00012A (v02 HP     ShmTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41F2000 00723C (v02 AMD    AmdTable 00000002 MSFT 04000000)
+Dec 15 07:14:36 fedora kernel: ACPI: IVRS 0x00000000B41F1000 0001A4 (v02 AMD    AmdTable 00000001 AMD  00000000)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41F0000 000257 (v01 AMD    STD3     00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41EF000 000148 (v01 HP     OPALPWD  00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: RTMA 0x00000000B41ED000 00009E (v01 HP     _HBMART_ 00001000 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41EB000 001575 (v02 HP     UcsiAcpi 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41EA000 0000FB (v02 HP     UcsiCntr 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41E9000 0005FB (v02 HPQOEM Tpm2Tabl 00001000 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: TPM2 0x00000000B41E8000 000034 (v03 HPQOEM EDK2     00000002      01000013)
+Dec 15 07:14:36 fedora kernel: ACPI: OEML 0x00000000B41E7000 000028 (v03 HPQOEM EDK2     00000002      01000013)
+Dec 15 07:14:36 fedora kernel: ACPI: ASF! 0x00000000B41E5000 00006E (v32 HPQOEM 8760     00000001 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: MSDM 0x00000000B41E4000 000055 (v03 HPQOEM SLIC-BPC 00000000 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: SLIC 0x00000000B41E3000 000176 (v01 HPQOEM SLIC-BPC 00000001 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: WSMT 0x00000000B41E2000 000028 (v01 HPQOEM 8760     00000001 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: HPET 0x00000000B41E1000 000038 (v01 HPQOEM 8760     00000001 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: APIC 0x00000000B41E0000 000138 (v02 HPQOEM 8760     00000001 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: MCFG 0x00000000B41DF000 00003C (v01 HPQOEM 8760     00000001 HP   00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41FC000 00014D (v01 HPQOEM AMDNFCI2 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41C7000 002B80 (v01 AMD    AmdTable 00000001 AMD  00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: CRAT 0x00000000B41C6000 000BA8 (v01 AMD    AmdTable 00000001 AMD  00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: CDIT 0x00000000B41C5000 000029 (v01 AMD    AmdTable 00000001 AMD  00000001)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41C4000 00019B (v01 HP     HPNBCONV 00001000 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41C3000 000542 (v01 HP     AMDTPL   00001000 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41C2000 000E88 (v01 HP     HPADNBWL 00001000 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41C1000 000032 (v01 HP     HPCONDEV 00001000 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41C0000 000069 (v01 HP     HPCAHWID 00001000 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: VFCT 0x00000000B41B2000 00D684 (v01 HPQOEM SLIC-BPC 00000001 AMD  31504F47)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41B1000 000149 (v01 AMD    AmdTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41AD000 0032BA (v01 AMD    AmdTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: BGRT 0x00000000B41AC000 000038 (v01 HPQOEM EDK2     00000002      01000013)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41AB000 000241 (v01 AMD    AmdTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41AA000 000665 (v01 AMD    AmdTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41A9000 0000D0 (v01 AMD    AmdTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41A8000 00069A (v01 AMD    AmdTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41A7000 00008D (v01 AMD    AmdTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41A6000 00089D (v01 AMD    AmdTable 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000B41EE000 0002F9 (v02 HP     PwrCtlEv 00000001 INTL 20160527)
+Dec 15 07:14:36 fedora kernel: ACPI: FPDT 0x00000000B41A5000 000044 (v01 HPQOEM EDK2     00000002      01000013)
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving FACP table memory at [mem 0xb41e6000-0xb41e610b]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving DSDT table memory at [mem 0xb41ca000-0xb41ddbbf]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving FACS table memory at [mem 0xb3ed2000-0xb3ed203f]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41fb000-0xb41fb2d6]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41fa000-0xb41fa129]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41f2000-0xb41f923b]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving IVRS table memory at [mem 0xb41f1000-0xb41f11a3]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41f0000-0xb41f0256]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41ef000-0xb41ef147]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving RTMA table memory at [mem 0xb41ed000-0xb41ed09d]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41eb000-0xb41ec574]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41ea000-0xb41ea0fa]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41e9000-0xb41e95fa]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving TPM2 table memory at [mem 0xb41e8000-0xb41e8033]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving OEML table memory at [mem 0xb41e7000-0xb41e7027]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving ASF! table memory at [mem 0xb41e5000-0xb41e506d]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving MSDM table memory at [mem 0xb41e4000-0xb41e4054]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SLIC table memory at [mem 0xb41e3000-0xb41e3175]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving WSMT table memory at [mem 0xb41e2000-0xb41e2027]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving HPET table memory at [mem 0xb41e1000-0xb41e1037]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving APIC table memory at [mem 0xb41e0000-0xb41e0137]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving MCFG table memory at [mem 0xb41df000-0xb41df03b]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41fc000-0xb41fc14c]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41c7000-0xb41c9b7f]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving CRAT table memory at [mem 0xb41c6000-0xb41c6ba7]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving CDIT table memory at [mem 0xb41c5000-0xb41c5028]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41c4000-0xb41c419a]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41c3000-0xb41c3541]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41c2000-0xb41c2e87]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41c1000-0xb41c1031]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41c0000-0xb41c0068]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving VFCT table memory at [mem 0xb41b2000-0xb41bf683]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41b1000-0xb41b1148]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41ad000-0xb41b02b9]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving BGRT table memory at [mem 0xb41ac000-0xb41ac037]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41ab000-0xb41ab240]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41aa000-0xb41aa664]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41a9000-0xb41a90cf]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41a8000-0xb41a8699]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41a7000-0xb41a708c]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41a6000-0xb41a689c]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving SSDT table memory at [mem 0xb41ee000-0xb41ee2f8]
+Dec 15 07:14:36 fedora kernel: ACPI: Reserving FPDT table memory at [mem 0xb41a5000-0xb41a5043]
+Dec 15 07:14:36 fedora kernel: ACPI: Table Upgrade: install [SSDT-HPFIX -FIXTPOS ]
+Dec 15 07:14:36 fedora kernel: ACPI: SSDT 0x00000000C7FFF000 00002C (v02 HPFIX  FIXTPOS  00000001 INTL 20260930)
+Dec 15 07:14:36 fedora kernel: No NUMA configuration found
+Dec 15 07:14:36 fedora kernel: Faking a node at [mem 0x0000000000000000-0x000000040f33ffff]
+Dec 15 07:14:36 fedora kernel: NODE_DATA(0) allocated [mem 0x40f314f80-0x40f33ffff]
+Dec 15 07:14:36 fedora kernel: ACPI: PM-Timer IO Port: 0x408
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x00] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x01] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x02] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x03] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x04] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x05] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x06] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x07] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x08] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x09] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x0a] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x0b] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x0c] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x0d] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x0e] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: ACPI: LAPIC_NMI (acpi_id[0x0f] high edge lint[0x1])
+Dec 15 07:14:36 fedora kernel: IOAPIC[0]: apic_id 33, version 33, address 0xfec00000, GSI 0-23
+Dec 15 07:14:36 fedora kernel: IOAPIC[1]: apic_id 34, version 33, address 0xfec01000, GSI 24-55
+Dec 15 07:14:36 fedora kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+Dec 15 07:14:36 fedora kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 low level)
+Dec 15 07:14:36 fedora kernel: ACPI: Using ACPI (MADT) for SMP configuration information
+Dec 15 07:14:36 fedora kernel: ACPI: HPET id: 0x10228210 base: 0xfed00000
+Dec 15 07:14:36 fedora kernel: e820: update [mem 0xad4df000-0xad527fff] System RAM ==> device reserved
+Dec 15 07:14:36 fedora kernel: CPU topo: Max. logical packages:   1
+Dec 15 07:14:36 fedora kernel: CPU topo: Max. logical nodes:      1
+Dec 15 07:14:36 fedora kernel: CPU topo: Num. nodes per package:  1
+Dec 15 07:14:36 fedora kernel: CPU topo: Max. logical dies:       1
+Dec 15 07:14:36 fedora kernel: CPU topo: Max. dies per package:   1
+Dec 15 07:14:36 fedora kernel: CPU topo: Max. threads per core:   2
+Dec 15 07:14:36 fedora kernel: CPU topo: Num. cores per package:     6
+Dec 15 07:14:36 fedora kernel: CPU topo: Num. threads per package:  12
+Dec 15 07:14:36 fedora kernel: CPU topo: Allowing 12 present CPUs plus 0 hotplug CPUs
+Dec 15 07:14:36 fedora kernel: PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+Dec 15 07:14:36 fedora kernel: PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+Dec 15 07:14:36 fedora kernel: PM: hibernation: Registered nosave memory: [mem 0x09f00000-0x09f0cfff]
+Dec 15 07:14:36 fedora kernel: PM: hibernation: Registered nosave memory: [mem 0xad4df000-0xad527fff]
+Dec 15 07:14:36 fedora kernel: PM: hibernation: Registered nosave memory: [mem 0xb207e000-0xb41fdfff]
+Dec 15 07:14:36 fedora kernel: PM: hibernation: Registered nosave memory: [mem 0xc7fff000-0xc7ffffff]
+Dec 15 07:14:36 fedora kernel: PM: hibernation: Registered nosave memory: [mem 0xc8000000-0xffffffff]
+Dec 15 07:14:36 fedora kernel: [gap 0xd0000000-0xfed7ffff] available for PCI devices
+Dec 15 07:14:36 fedora kernel: Booting paravirtualized kernel on bare hardware
+Dec 15 07:14:36 fedora kernel: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+Dec 15 07:14:36 fedora kernel: Zone ranges:
+Dec 15 07:14:36 fedora kernel:   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+Dec 15 07:14:36 fedora kernel:   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+Dec 15 07:14:36 fedora kernel:   Normal   [mem 0x0000000100000000-0x000000040f33ffff]
+Dec 15 07:14:36 fedora kernel:   Device   empty
+Dec 15 07:14:36 fedora kernel: Movable zone start for each node
+Dec 15 07:14:36 fedora kernel: Early memory node ranges
+Dec 15 07:14:36 fedora kernel:   node   0: [mem 0x0000000000001000-0x000000000009efff]
+Dec 15 07:14:36 fedora kernel:   node   0: [mem 0x0000000000100000-0x0000000009efffff]
+Dec 15 07:14:36 fedora kernel:   node   0: [mem 0x0000000009f0d000-0x00000000b207dfff]
+Dec 15 07:14:36 fedora kernel:   node   0: [mem 0x00000000b41fe000-0x00000000c7ffffff]
+Dec 15 07:14:36 fedora kernel:   node   0: [mem 0x0000000100000000-0x000000040f33ffff]
+Dec 15 07:14:36 fedora kernel: Initmem setup node 0 [mem 0x0000000000001000-0x000000040f33ffff]
+Dec 15 07:14:36 fedora kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+Dec 15 07:14:36 fedora kernel: On node 0, zone DMA: 97 pages in unavailable ranges
+Dec 15 07:14:36 fedora kernel: On node 0, zone DMA32: 13 pages in unavailable ranges
+Dec 15 07:14:36 fedora kernel: On node 0, zone DMA32: 8576 pages in unavailable ranges
+Dec 15 07:14:36 fedora kernel: On node 0, zone Normal: 3264 pages in unavailable ranges
+Dec 15 07:14:36 fedora kernel: setup_percpu: NR_CPUS:8192 nr_cpumask_bits:12 nr_cpu_ids:12 nr_node_ids:1
+Dec 15 07:14:36 fedora kernel: percpu: Embedded 85 pages/cpu s225280 r8192 d114688 u524288
+Dec 15 07:14:36 fedora kernel: pcpu-alloc: s225280 r8192 d114688 u524288 alloc=1*2097152
+Dec 15 07:14:36 fedora kernel: pcpu-alloc: [0] 00 01 02 03 [0] 04 05 06 07 
+Dec 15 07:14:36 fedora kernel: pcpu-alloc: [0] 08 09 10 11 
+Dec 15 07:14:36 fedora kernel: Kernel command line: BOOT_IMAGE=(hd0,gpt7)/vmlinuz-7.3.3-200.fc44.x86_64 root=UUID=df901879-1719-4e1e-9de0-dd5bddd0b328 ro rootflags=subvol=root rhgb quiet
+Dec 15 07:14:36 fedora kernel: Unknown kernel command line parameters "rhgb", will be passed to user space.
+Dec 15 07:14:36 fedora kernel: printk: log buffer data + meta data: 262144 + 1114112 = 1376256 bytes
+Dec 15 07:14:36 fedora kernel: Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+Dec 15 07:14:36 fedora kernel: Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+Dec 15 07:14:36 fedora kernel: software IO TLB: area num 16.
+Dec 15 07:14:36 fedora kernel: Fallback order for Node 0: 0 
+Dec 15 07:14:36 fedora kernel: Built 1 zonelists, mobility grouping on.  Total pages: 4018513
+Dec 15 07:14:36 fedora kernel: Policy zone: Normal
+Dec 15 07:14:36 fedora kernel: mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+Dec 15 07:14:36 fedora kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=12, Nodes=1
+Dec 15 07:14:36 fedora kernel: ftrace: allocating 65243 entries in 256 pages
+Dec 15 07:14:36 fedora kernel: ftrace: allocated 256 pages with 1 groups
+Dec 15 07:14:36 fedora kernel: Dynamic Preempt: lazy
+Dec 15 07:14:36 fedora kernel: rcu: Preemptible hierarchical RCU implementation.
+Dec 15 07:14:36 fedora kernel: rcu:         RCU event tracing is enabled.
+Dec 15 07:14:36 fedora kernel: rcu:         RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=12.
+Dec 15 07:14:36 fedora kernel:         Trampoline variant of Tasks RCU enabled.
+Dec 15 07:14:36 fedora kernel:         Rude variant of Tasks RCU enabled.
+Dec 15 07:14:36 fedora kernel:         Tracing variant of Tasks RCU enabled.
+Dec 15 07:14:36 fedora kernel: rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+Dec 15 07:14:36 fedora kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=12
+Dec 15 07:14:36 fedora kernel: RCU Tasks: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=12.
+Dec 15 07:14:36 fedora kernel: RCU Tasks Rude: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=12.
+Dec 15 07:14:36 fedora kernel: NR_IRQS: 524544, nr_irqs: 1064, preallocated irqs: 16
+Dec 15 07:14:36 fedora kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+Dec 15 07:14:36 fedora kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+Dec 15 07:14:36 fedora kernel: kfence: initialized - using 2097152 bytes for 255 objects at 0x(____ptrval____)-0x(____ptrval____)
+Dec 15 07:14:36 fedora kernel: Console: colour dummy device 80x25
+Dec 15 07:14:36 fedora kernel: printk: legacy console [tty0] enabled
+Dec 15 07:14:36 fedora kernel: ACPI: Core revision 20260408
+Dec 15 07:14:36 fedora kernel: clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 133484873504 ns
+Dec 15 07:14:36 fedora kernel: APIC: Switch to symmetric I/O mode setup
+Dec 15 07:14:36 fedora kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:\_SB.FUR0, rdevid:0xa0
+Dec 15 07:14:36 fedora kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:\_SB.FUR1, rdevid:0xa0
+Dec 15 07:14:36 fedora kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:\_SB.FUR2, rdevid:0xa0
+Dec 15 07:14:36 fedora kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:\_SB.FUR3, rdevid:0xa0
+Dec 15 07:14:36 fedora kernel: AMD-Vi: Using global IVHD EFR:0x206d73ef22254ade, EFR2:0x0
+Dec 15 07:14:36 fedora kernel: ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+Dec 15 07:14:36 fedora kernel: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x1e36668feb2, max_idle_ns: 440795310268 ns
+Dec 15 07:14:36 fedora kernel: Calibrating delay loop (skipped), value calculated using timer frequency.. 4191.98 BogoMIPS (lpj=2095992)
+Dec 15 07:14:36 fedora kernel: x86/cpu: User Mode Instruction Prevention (UMIP) activated
+Dec 15 07:14:36 fedora kernel: LVT offset 1 assigned for vector 0xf9
+Dec 15 07:14:36 fedora kernel: LVT offset 2 assigned for vector 0xf4
+Dec 15 07:14:36 fedora kernel: Last level iTLB entries: 4KB 1024, 2MB 1024, 4MB 512
+Dec 15 07:14:36 fedora kernel: Last level dTLB entries: 4KB 2048, 2MB 2048, 4MB 1024, 1GB 0
+Dec 15 07:14:36 fedora kernel: process: using mwait in idle threads
+Dec 15 07:14:36 fedora kernel: mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+Dec 15 07:14:36 fedora kernel: Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+Dec 15 07:14:36 fedora kernel: Spectre V2 : Mitigation: Retpolines
+Dec 15 07:14:36 fedora kernel: RETBleed: Mitigation: untrained return thunk
+Dec 15 07:14:36 fedora kernel: Spectre V2 : Selecting STIBP always-on mode to complement retbleed mitigation
+Dec 15 07:14:36 fedora kernel: Spectre V2 : User space: Mitigation: STIBP always-on protection
+Dec 15 07:14:36 fedora kernel: Speculative Return Stack Overflow: Mitigation: Safe RET
+Dec 15 07:14:36 fedora kernel: VMSCAPE: Mitigation: IBPB before exit to userspace
+Dec 15 07:14:36 fedora kernel: Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+Dec 15 07:14:36 fedora kernel: Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+Dec 15 07:14:36 fedora kernel: Spectre V2 : Enabling Speculation Barrier for firmware calls
+Dec 15 07:14:36 fedora kernel: active return thunk: retbleed_return_thunk
+Dec 15 07:14:36 fedora kernel: Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+Dec 15 07:14:36 fedora kernel: active return thunk: srso_return_thunk
+Dec 15 07:14:36 fedora kernel: x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+Dec 15 07:14:36 fedora kernel: x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+Dec 15 07:14:36 fedora kernel: x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+Dec 15 07:14:36 fedora kernel: x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+Dec 15 07:14:36 fedora kernel: x86/fpu: Enabled xstate features 0x7, context size is 832 bytes, using 'compacted' format.
+Dec 15 07:14:36 fedora kernel: pid_max: default: 32768 minimum: 301
+Dec 15 07:14:36 fedora kernel: Yama: becoming mindful.
+Dec 15 07:14:36 fedora kernel: SELinux:  Initializing.
+Dec 15 07:14:36 fedora kernel: LSM support for eBPF active
+Dec 15 07:14:36 fedora kernel: landlock: Up and running.
+Dec 15 07:14:36 fedora kernel: Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+Dec 15 07:14:36 fedora kernel: Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+Dec 15 07:14:36 fedora kernel: VFS: Finished mounting rootfs on nullfs
+Dec 15 07:14:36 fedora kernel: smpboot: CPU0: AMD Ryzen 5 PRO 4650U with Radeon Graphics (family: 0x17, model: 0x60, stepping: 0x1)
+Dec 15 07:14:36 fedora kernel: Performance Events: Fam17h+ core perfctr, AMD PMU driver.
+Dec 15 07:14:36 fedora kernel: ... version:                   0
+Dec 15 07:14:36 fedora kernel: ... bit width:                 48
+Dec 15 07:14:36 fedora kernel: ... generic counters:          6
+Dec 15 07:14:36 fedora kernel: ... generic bitmap:            000000000000003f
+Dec 15 07:14:36 fedora kernel: ... fixed-purpose counters:    0
+Dec 15 07:14:36 fedora kernel: ... fixed-purpose bitmap:      0000000000000000
+Dec 15 07:14:36 fedora kernel: ... value mask:                0000ffffffffffff
+Dec 15 07:14:36 fedora kernel: ... max period:                00007fffffffffff
+Dec 15 07:14:36 fedora kernel: ... global_ctrl mask:          000000000000003f
+Dec 15 07:14:36 fedora kernel: signal: max sigframe size: 1776
+Dec 15 07:14:36 fedora kernel: rcu: Hierarchical SRCU implementation.
+Dec 15 07:14:36 fedora kernel: rcu:         Max phase no-delay instances is 400.
+Dec 15 07:14:36 fedora kernel: Timer migration: 2 hierarchy levels; 8 children per group; 2 crossnode level
+Dec 15 07:14:36 fedora kernel: NMI watchdog: Enabled. Permanently consumes one hw-PMU counter.
+Dec 15 07:14:36 fedora kernel: smp: Bringing up secondary CPUs ...
+Dec 15 07:14:36 fedora kernel: smpboot: x86: Booting SMP configuration:
+Dec 15 07:14:36 fedora kernel: .... node  #0, CPUs:        #2  #4  #6  #8 #10  #1  #3  #5  #7  #9 #11
+Dec 15 07:14:36 fedora kernel: Spectre V2 : Update user space SMT mitigation: STIBP always-on
+Dec 15 07:14:36 fedora kernel: smp: Brought up 1 node, 12 CPUs
+Dec 15 07:14:36 fedora kernel: smpboot: Total of 12 processors activated (50303.80 BogoMIPS)
+Dec 15 07:14:36 fedora kernel: Memory: 15489136K/16074052K available (24755K kernel code, 4819K rwdata, 18980K rodata, 5372K init, 6200K bss, 558872K reserved, 0K cma-reserved)
+Dec 15 07:14:36 fedora kernel: devtmpfs: initialized
+Dec 15 07:14:36 fedora kernel: x86/mm: Memory block size: 128MB
+Dec 15 07:14:36 fedora kernel: ACPI: PM: Registering ACPI NVS region [mem 0x09f00000-0x09f0cfff] (53248 bytes)
+Dec 15 07:14:36 fedora kernel: ACPI: PM: Registering ACPI NVS region [mem 0xb3a7e000-0xb417dfff] (7340032 bytes)
+Dec 15 07:14:36 fedora kernel: ACPI: PM: Registering ACPI NVS region [mem 0xc7fff000-0xc7fff02b] (44 bytes)
+Dec 15 07:14:36 fedora kernel: posixtimers hash table entries: 8192 (order: 5, 131072 bytes, linear)
+Dec 15 07:14:36 fedora kernel: futex hash table entries: 4096 (262144 bytes on 1 NUMA nodes, total 256 KiB, linear).
+Dec 15 07:14:36 fedora kernel: xor: automatically using best checksumming function   avx       
+Dec 15 07:14:36 fedora kernel: PM: RTC time: 01:14:34, date: 2026-12-15
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+Dec 15 07:14:36 fedora kernel: DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+Dec 15 07:14:36 fedora kernel: DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+Dec 15 07:14:36 fedora kernel: DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+Dec 15 07:14:36 fedora kernel: audit: initializing netlink subsys (disabled)
+Dec 15 07:14:36 fedora kernel: audit: type=2000 audit(1797297274.178:1): state=initialized audit_enabled=0 res=1
+Dec 15 07:14:36 fedora kernel: thermal_sys: Registered thermal governor 'fair_share'
+Dec 15 07:14:36 fedora kernel: thermal_sys: Registered thermal governor 'bang_bang'
+Dec 15 07:14:36 fedora kernel: thermal_sys: Registered thermal governor 'step_wise'
+Dec 15 07:14:36 fedora kernel: thermal_sys: Registered thermal governor 'user_space'
+Dec 15 07:14:36 fedora kernel: cpuidle: using governor menu
+Dec 15 07:14:36 fedora kernel: efi: Freeing EFI boot services memory: 62120K
+Dec 15 07:14:36 fedora kernel: ACPI FADT declares the system doesn't support PCIe ASPM, so disable it
+Dec 15 07:14:36 fedora kernel: acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+Dec 15 07:14:36 fedora kernel: PCI: ECAM [mem 0xf8000000-0xfbffffff] (base 0xf8000000) for domain 0000 [bus 00-3f]
+Dec 15 07:14:36 fedora kernel: PCI: Using configuration type 1 for base access
+Dec 15 07:14:36 fedora kernel: virt/tdx: TDX not supported by the host platform
+Dec 15 07:14:36 fedora kernel: kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+Dec 15 07:14:36 fedora kernel: HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+Dec 15 07:14:36 fedora kernel: HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+Dec 15 07:14:36 fedora kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+Dec 15 07:14:36 fedora kernel: HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+Dec 15 07:14:36 fedora kernel: raid6: using avx2x2 recovery algorithm
+Dec 15 07:14:36 fedora kernel: ACPI: Added _OSI(Module Device)
+Dec 15 07:14:36 fedora kernel: ACPI: Added _OSI(Processor Device)
+Dec 15 07:14:36 fedora kernel: ACPI: Added _OSI(Processor Aggregator Device)
+Dec 15 07:14:36 fedora kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.BUSB.SAT1], AE_NOT_FOUND (20260408/dswload2-162)
+Dec 15 07:14:36 fedora kernel: ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20260408/psobject-220)
+Dec 15 07:14:36 fedora kernel: ACPI: Skipping parse of AML opcode: Scope (0x0010)
+Dec 15 07:14:36 fedora kernel: ACPI: 26 ACPI AML tables successfully acquired and loaded
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_: platform _OSC: OS support mask [006e7eff]
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_: platform _OSC: OS control mask [00000004]
+Dec 15 07:14:36 fedora kernel: ACPI: EC: EC started
+Dec 15 07:14:36 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 07:14:36 fedora kernel: ACPI: [Firmware Bug]: BIOS _OSI(Linux) query ignored
+Dec 15 07:14:36 fedora kernel: ACPI: EC: EC_CMD/EC_SC=0x66, EC_DATA=0x62
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.LPCB.EC0_: Boot DSDT EC used to handle transactions
+Dec 15 07:14:36 fedora kernel: ACPI: Interpreter enabled
+Dec 15 07:14:36 fedora kernel: ACPI: PM: (supports S0 S4 S5)
+Dec 15 07:14:36 fedora kernel: ACPI: Using IOAPIC for interrupt routing
+Dec 15 07:14:36 fedora kernel: PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+Dec 15 07:14:36 fedora kernel: PCI: Ignoring E820 reservations for host bridge windows
+Dec 15 07:14:36 fedora kernel: ACPI: Enabled 4 GPEs in block 00 to 1F
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.GP12.PXP_: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.GP13.NCRD.WLRT: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.GP24.P0NV: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.BUSA.XHC0.P0U0: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.BUSA.XHC0.P3U0: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.BUSA.XHC1.P0U1: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.BUSA.XHC1.P3U1: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.BUSA.HDEF.APPR: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.P0S0: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.P3S0: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.P0S1: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.P3S1: New power resource
+Dec 15 07:14:36 fedora kernel: ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+Dec 15 07:14:36 fedora kernel: acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+Dec 15 07:14:36 fedora kernel: acpi PNP0A08:00: _OSC: platform does not support [SHPCHotplug LTR DPC]
+Dec 15 07:14:36 fedora kernel: acpi PNP0A08:00: _OSC: OS now controls [PCIeHotplug PME AER PCIeCapability]
+Dec 15 07:14:36 fedora kernel: acpi PNP0A08:00: FADT indicates ASPM is unsupported, using BIOS configuration
+Dec 15 07:14:36 fedora kernel: acpi PNP0A08:00: [Firmware Info]: ECAM [mem 0xf8000000-0xfbffffff] for domain 0000 [bus 00-3f] only partially covers this bridge
+Dec 15 07:14:36 fedora kernel: PCI host bridge to bus 0000:00
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [mem 0x000c0000-0x000cffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [mem 0x000d0000-0x000effff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [mem 0xd0000000-0xf7ffffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [mem 0xfc000000-0xfeafffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [mem 0x40f340000-0x42fffffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [mem 0x450200000-0xfd01ffffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: root bus resource [bus 00-ff]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:00.0: [1022:1630] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:00.2: [1022:1631] type 00 class 0x080600 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.0: [1022:1632] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.3: [1022:1634] type 01 class 0x060400 PCIe Root Port
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.3: PCI bridge to [bus 01]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.3:   bridge window [mem 0xfc500000-0xfc5fffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.3: PME# supported from D0 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:00:02.0: [1022:1632] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.0: [1022:1632] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1: [1022:1635] type 01 class 0x060400 PCIe Root Port
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1: PCI bridge to [bus 02]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1:   bridge window [io  0x1000-0x1fff]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1:   bridge window [mem 0xfc100000-0xfc4fffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1:   bridge window [mem 0x460000000-0x4701fffff 64bit pref]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1: PME# supported from D0 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2: [1022:1635] type 01 class 0x060400 PCIe Root Port
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2: PCI bridge to [bus 03]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2:   bridge window [mem 0xfc000000-0xfc0fffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2: PME# supported from D0 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:00:14.0: [1022:790b] type 00 class 0x0c0500 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:14.3: [1022:790e] type 00 class 0x060100 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.0: [1022:1448] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.1: [1022:1449] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.2: [1022:144a] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.3: [1022:144b] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.4: [1022:144c] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.5: [1022:144d] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.6: [1022:144e] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.7: [1022:144f] type 00 class 0x060000 conventional PCI endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:01:00.0: [8086:2723] type 00 class 0x028000 PCIe Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:01:00.0: BAR 0 [mem 0xfc500000-0xfc503fff 64bit]
+Dec 15 07:14:36 fedora kernel: pci 0000:01:00.0: PME# supported from D0 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.3: PCI bridge to [bus 01]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: [1002:1636] type 00 class 0x030000 PCIe Legacy Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: BAR 0 [mem 0x460000000-0x46fffffff 64bit pref]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: BAR 2 [mem 0x470000000-0x4701fffff 64bit pref]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: BAR 4 [io  0x1000-0x10ff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: BAR 5 [mem 0xfc400000-0xfc47ffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: PME# supported from D1 D2 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.1: [1002:1637] type 00 class 0x040300 PCIe Legacy Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.1: BAR 0 [mem 0xfc4c8000-0xfc4cbfff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.1: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.1: PME# supported from D1 D2 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.2: [1022:15df] type 00 class 0x108000 PCIe Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.2: BAR 2 [mem 0xfc300000-0xfc3fffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.2: BAR 5 [mem 0xfc4cc000-0xfc4cdfff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.2: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.3: [1022:1639] type 00 class 0x0c0330 PCIe Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.3: BAR 0 [mem 0xfc100000-0xfc1fffff 64bit]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.3: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.3: PME# supported from D0 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.4: [1022:1639] type 00 class 0x0c0330 PCIe Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.4: BAR 0 [mem 0xfc200000-0xfc2fffff 64bit]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.4: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.4: PME# supported from D0 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.5: [1022:15e2] type 00 class 0x048000 PCIe Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.5: BAR 0 [mem 0xfc480000-0xfc4bffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.5: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.5: PME# supported from D0 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.6: [1022:15e3] type 00 class 0x040300 PCIe Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.6: BAR 0 [mem 0xfc4c0000-0xfc4c7fff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.6: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.6: PME# supported from D0 D3hot D3cold
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1: PCI bridge to [bus 02]
+Dec 15 07:14:36 fedora kernel: pci 0000:03:00.0: [1022:7901] type 00 class 0x010601 PCIe Endpoint
+Dec 15 07:14:36 fedora kernel: pci 0000:03:00.0: BAR 5 [mem 0xfc000000-0xfc0007ff]
+Dec 15 07:14:36 fedora kernel: pci 0000:03:00.0: enabling Extended Tags
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2: PCI bridge to [bus 03]
+Dec 15 07:14:36 fedora kernel: Low-power S0 idle used by default for system suspend
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKA configured for IRQ 0
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKA disabled
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKB configured for IRQ 0
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKB disabled
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKC configured for IRQ 0
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKC disabled
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKD configured for IRQ 0
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKD disabled
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKE configured for IRQ 0
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKE disabled
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKF configured for IRQ 0
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKF disabled
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKG configured for IRQ 0
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKG disabled
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKH configured for IRQ 0
+Dec 15 07:14:36 fedora kernel: ACPI: PCI: Interrupt link LNKH disabled
+Dec 15 07:14:36 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 07:14:36 fedora kernel: ACPI: EC: event unblocked
+Dec 15 07:14:36 fedora kernel: ACPI: EC: EC_CMD/EC_SC=0x66, EC_DATA=0x62
+Dec 15 07:14:36 fedora kernel: ACPI: EC: GPE=0x3
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.LPCB.EC0_: Boot DSDT EC initialization complete
+Dec 15 07:14:36 fedora kernel: ACPI: \_SB_.PCI0.LPCB.EC0_: EC: Used to handle transactions and events
+Dec 15 07:14:36 fedora kernel: iommu: Default domain type: Translated
+Dec 15 07:14:36 fedora kernel: iommu: DMA domain TLB invalidation policy: lazy mode
+Dec 15 07:14:36 fedora kernel: SCSI subsystem initialized
+Dec 15 07:14:36 fedora kernel: libata version 3.00 loaded.
+Dec 15 07:14:36 fedora kernel: ACPI: bus type USB registered
+Dec 15 07:14:36 fedora kernel: usbcore: registered new interface driver usbfs
+Dec 15 07:14:36 fedora kernel: usbcore: registered new interface driver hub
+Dec 15 07:14:36 fedora kernel: usbcore: registered new device driver usb
+Dec 15 07:14:36 fedora kernel: pps_core: LinuxPPS API ver. 1 registered
+Dec 15 07:14:36 fedora kernel: pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+Dec 15 07:14:36 fedora kernel: PTP clock support registered
+Dec 15 07:14:36 fedora kernel: EDAC MC: Ver: 3.0.0
+Dec 15 07:14:36 fedora kernel: efivars: Registered efivars operations
+Dec 15 07:14:36 fedora kernel: NetLabel: Initializing
+Dec 15 07:14:36 fedora kernel: NetLabel:  domain hash size = 128
+Dec 15 07:14:36 fedora kernel: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+Dec 15 07:14:36 fedora kernel: NetLabel:  unlabeled traffic allowed by default
+Dec 15 07:14:36 fedora kernel: mctp: management component transport protocol core
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_MCTP protocol family
+Dec 15 07:14:36 fedora kernel: PCI: Using ACPI for IRQ routing
+Dec 15 07:14:36 fedora kernel: PCI: pci_cache_line_size set to 64 bytes
+Dec 15 07:14:36 fedora kernel: e820: register RAM buffer resource [mem 0x0009f000-0x0009ffff]
+Dec 15 07:14:36 fedora kernel: e820: register RAM buffer resource [mem 0x09f00000-0x0bffffff]
+Dec 15 07:14:36 fedora kernel: e820: register RAM buffer resource [mem 0xad4df000-0xafffffff]
+Dec 15 07:14:36 fedora kernel: e820: register RAM buffer resource [mem 0xb207e000-0xb3ffffff]
+Dec 15 07:14:36 fedora kernel: e820: register RAM buffer resource [mem 0xc7fff000-0xc7ffffff]
+Dec 15 07:14:36 fedora kernel: e820: register RAM buffer resource [mem 0x40f340000-0x40fffffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: vgaarb: setting as boot VGA device
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: vgaarb: bridge control possible
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: vgaarb: VGA device added: decodes=io+mem,owns=none,locks=none
+Dec 15 07:14:36 fedora kernel: vgaarb: loaded
+Dec 15 07:14:36 fedora kernel: hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+Dec 15 07:14:36 fedora kernel: hpet0: 3 comparators, 32-bit 14.318180 MHz counter
+Dec 15 07:14:36 fedora kernel: clocksource: Switched to clocksource tsc-early
+Dec 15 07:14:36 fedora kernel: VFS: Disk quotas dquot_6.6.0
+Dec 15 07:14:36 fedora kernel: VFS: Dquot-cache hash table entries: 512 (4096 bytes)
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Skipped [io  0x0010-0x001f]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Skipped [io  0x002e-0x002f]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Skipped [io  0x0072-0x0073]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Skipped [io  0x0080]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Skipped [io  0x00b0-0x00b1]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Skipped [io  0x0092]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0400-0x04cf]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x04d0-0x04d1]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x04d6]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0680-0x06ff]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x077a]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0c00-0x0c01]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0c14]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0c50-0x0c52]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0c6c]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0c6f]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0cd0-0x0cdb]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:00: Reserved [io  0x0840-0x0847]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C01:00: Could not reserve [mem 0x000e0000-0x000fffff]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:01: Reserved [io  0x0200-0x027f]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:01: Reserved [mem 0xfedf1000-0xfedf1fff]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:02: Could not reserve [mem 0xfec00000-0xfec00fff]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:02: Reserved [mem 0xfee00000-0xfee00fff]
+Dec 15 07:14:36 fedora kernel: acpi PNP0C02:02: Reserved [mem 0xfec20000-0xfec20fff]
+Dec 15 07:14:36 fedora kernel: pnp: PnP ACPI init
+Dec 15 07:14:36 fedora kernel: pnp: PnP ACPI: found 1 devices
+Dec 15 07:14:36 fedora kernel: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_INET protocol family
+Dec 15 07:14:36 fedora kernel: IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+Dec 15 07:14:36 fedora kernel: tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+Dec 15 07:14:36 fedora kernel: Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+Dec 15 07:14:36 fedora kernel: TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+Dec 15 07:14:36 fedora kernel: TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+Dec 15 07:14:36 fedora kernel: TCP: Hash tables configured (established 131072 bind 65536)
+Dec 15 07:14:36 fedora kernel: MPTCP token hash table entries: 16384 (order: 7, 393216 bytes, linear)
+Dec 15 07:14:36 fedora kernel: UDP hash table entries: 8192 (order: 7, 524288 bytes, linear)
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_XDP protocol family
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.3: PCI bridge to [bus 01]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.3:   bridge window [mem 0xfc500000-0xfc5fffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1: PCI bridge to [bus 02]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1:   bridge window [io  0x1000-0x1fff]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1:   bridge window [mem 0xfc100000-0xfc4fffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1:   bridge window [mem 0x460000000-0x4701fffff 64bit pref]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2: PCI bridge to [bus 03]
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2:   bridge window [mem 0xfc000000-0xfc0fffff]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 7 [mem 0x000c0000-0x000cffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 8 [mem 0x000d0000-0x000effff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 9 [mem 0xd0000000-0xf7ffffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 10 [mem 0xfc000000-0xfeafffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 11 [mem 0x40f340000-0x42fffffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:00: resource 12 [mem 0x450200000-0xfd01ffffff window]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:01: resource 1 [mem 0xfc500000-0xfc5fffff]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:02: resource 0 [io  0x1000-0x1fff]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:02: resource 1 [mem 0xfc100000-0xfc4fffff]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:02: resource 2 [mem 0x460000000-0x4701fffff 64bit pref]
+Dec 15 07:14:36 fedora kernel: pci_bus 0000:03: resource 1 [mem 0xfc000000-0xfc0fffff]
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.1: D0 power state depends on 0000:02:00.0
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.3: extending delay after power-on from D3hot to 20 msec
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.4: extending delay after power-on from D3hot to 20 msec
+Dec 15 07:14:36 fedora kernel: PCI: CLS 64 bytes, default 64
+Dec 15 07:14:36 fedora kernel: pci 0000:00:00.2: AMD-Vi: IOMMU performance counters supported
+Dec 15 07:14:36 fedora kernel: Trying to unpack rootfs image as initramfs...
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.0: Adding to iommu group 0
+Dec 15 07:14:36 fedora kernel: pci 0000:00:01.3: Adding to iommu group 1
+Dec 15 07:14:36 fedora kernel: pci 0000:00:02.0: Adding to iommu group 2
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.0: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.1: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:00:08.2: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:00:14.0: Adding to iommu group 4
+Dec 15 07:14:36 fedora kernel: pci 0000:00:14.3: Adding to iommu group 4
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.0: Adding to iommu group 5
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.1: Adding to iommu group 5
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.2: Adding to iommu group 5
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.3: Adding to iommu group 5
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.4: Adding to iommu group 5
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.5: Adding to iommu group 5
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.6: Adding to iommu group 5
+Dec 15 07:14:36 fedora kernel: pci 0000:00:18.7: Adding to iommu group 5
+Dec 15 07:14:36 fedora kernel: pci 0000:01:00.0: Adding to iommu group 6
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.0: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.1: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.2: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.3: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.4: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.5: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:02:00.6: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: pci 0000:03:00.0: Adding to iommu group 3
+Dec 15 07:14:36 fedora kernel: AMD-Vi: Extended features (0x206d73ef22254ade, 0x0): PPR X2APIC NX GT IA GA PC GA_vAPIC
+Dec 15 07:14:36 fedora kernel: AMD-Vi: Interrupt remapping enabled
+Dec 15 07:14:36 fedora kernel: AMD-Vi: X2APIC enabled
+Dec 15 07:14:36 fedora kernel: AMD-Vi: Virtual APIC enabled
+Dec 15 07:14:36 fedora kernel: PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+Dec 15 07:14:36 fedora kernel: software IO TLB: mapped [mem 0x00000000c3fff000-0x00000000c7fff000] (64MB)
+Dec 15 07:14:36 fedora kernel: LVT offset 0 assigned for vector 0x400
+Dec 15 07:14:36 fedora kernel: perf: AMD IBS detected (0x000003ff)
+Dec 15 07:14:36 fedora kernel: amd_uncore: 4 amd_df counters detected
+Dec 15 07:14:36 fedora kernel: amd_uncore: 6 amd_l3 counters detected
+Dec 15 07:14:36 fedora kernel: perf/amd_iommu: Detected AMD IOMMU #0 (2 banks, 4 counters/bank).
+Dec 15 07:14:36 fedora kernel: Initialise system trusted keyrings
+Dec 15 07:14:36 fedora kernel: Key type blacklist registered
+Dec 15 07:14:36 fedora kernel: workingset: timestamp_bits=36 (anon: 31) max_order=22 bucket_order=0 (anon: 0)
+Dec 15 07:14:36 fedora kernel: integrity: Platform Keyring initialized
+Dec 15 07:14:36 fedora kernel: integrity: Machine keyring initialized
+Dec 15 07:14:36 fedora kernel: cryptd: max_cpu_qlen set to 1000
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_ALG protocol family
+Dec 15 07:14:36 fedora kernel: Key type asymmetric registered
+Dec 15 07:14:36 fedora kernel: Asymmetric key parser 'x509' registered
+Dec 15 07:14:36 fedora kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 244)
+Dec 15 07:14:36 fedora kernel: io scheduler mq-deadline registered
+Dec 15 07:14:36 fedora kernel: io scheduler kyber registered
+Dec 15 07:14:36 fedora kernel: io scheduler bfq registered
+Dec 15 07:14:36 fedora kernel: raid6: skipped pq benchmark and selected avx2x4
+Dec 15 07:14:36 fedora kernel: atomic64_test: passed for x86-64 platform with CX8 and with SSE
+Dec 15 07:14:36 fedora kernel: pcieport 0000:00:01.3: PME: Signaling with IRQ 35
+Dec 15 07:14:36 fedora kernel: pcieport 0000:00:08.1: PME: Signaling with IRQ 36
+Dec 15 07:14:36 fedora kernel: pcieport 0000:00:08.2: PME: Signaling with IRQ 37
+Dec 15 07:14:36 fedora kernel: ACPI: AC: AC Adapter [AC] (on-line)
+Dec 15 07:14:36 fedora kernel: input: Power Button as /devices/platform/PNP0C0C:00/input/input0
+Dec 15 07:14:36 fedora kernel: ACPI: button: Power Button [PWRB]
+Dec 15 07:14:36 fedora kernel: input: Sleep Button as /devices/platform/PNP0C0E:00/input/input1
+Dec 15 07:14:36 fedora kernel: ACPI: button: Sleep Button [SLPB]
+Dec 15 07:14:36 fedora kernel: input: Lid Switch as /devices/platform/PNP0C0D:00/input/input2
+Dec 15 07:14:36 fedora kernel: ACPI: button: Lid Switch [LID]
+Dec 15 07:14:36 fedora kernel: input: Power Button as /devices/platform/LNXPWRBN:00/input/input3
+Dec 15 07:14:36 fedora kernel: ACPI: button: Power Button [PWRF]
+Dec 15 07:14:36 fedora kernel: Monitor-Mwait will be used to enter C-1 state
+Dec 15 07:14:36 fedora kernel: acpi LNXTHERM:00: registered as thermal_zone0
+Dec 15 07:14:36 fedora kernel: ACPI: thermal: Thermal Zone [CPUZ] (72 C)
+Dec 15 07:14:36 fedora kernel: acpi LNXTHERM:01: registered as thermal_zone1
+Dec 15 07:14:36 fedora kernel: ACPI: thermal: Thermal Zone [GFXZ] (25 C)
+Dec 15 07:14:36 fedora kernel: acpi LNXTHERM:02: registered as thermal_zone2
+Dec 15 07:14:36 fedora kernel: ACPI: thermal: Thermal Zone [EXTZ] (26 C)
+Dec 15 07:14:36 fedora kernel: acpi LNXTHERM:03: registered as thermal_zone3
+Dec 15 07:14:36 fedora kernel: ACPI: thermal: Thermal Zone [LOCZ] (29 C)
+Dec 15 07:14:36 fedora kernel: acpi LNXTHERM:04: registered as thermal_zone4
+Dec 15 07:14:36 fedora kernel: ACPI: thermal: Thermal Zone [BATZ] (26 C)
+Dec 15 07:14:36 fedora kernel: ACPI BIOS Error (bug): AE_AML_PACKAGE_LIMIT, Index (0x000000005) is beyond end of object (length 0x5) (20260408/exoparg2-393)
+Dec 15 07:14:36 fedora kernel: ACPI Error: Aborting method \_TZ.GTTP due to previous error (AE_AML_PACKAGE_LIMIT) (20260408/psparse-543)
+Dec 15 07:14:36 fedora kernel: ACPI Error: Aborting method \_TZ.CHGZ._TMP due to previous error (AE_AML_PACKAGE_LIMIT) (20260408/psparse-543)
+Dec 15 07:14:36 fedora kernel: ACPI BIOS Error (bug): AE_AML_PACKAGE_LIMIT, Index (0x000000005) is beyond end of object (length 0x5) (20260408/exoparg2-393)
+Dec 15 07:14:36 fedora kernel: ACPI Error: Aborting method \_TZ.GTTP due to previous error (AE_AML_PACKAGE_LIMIT) (20260408/psparse-543)
+Dec 15 07:14:36 fedora kernel: ACPI Error: Aborting method \_TZ.CHGZ._TMP due to previous error (AE_AML_PACKAGE_LIMIT) (20260408/psparse-543)
+Dec 15 07:14:36 fedora kernel: Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+Dec 15 07:14:36 fedora kernel: Non-volatile memory driver v1.3
+Dec 15 07:14:36 fedora kernel: ACPI: battery: Slot [BAT0] (battery present)
+Dec 15 07:14:36 fedora kernel: tpm_tis IFX0785:00: 2.0 TPM (vendor-id 0x15D1, device-id 0x1B, rev-id 22)
+Dec 15 07:14:36 fedora kernel: Freeing initrd memory: 76512K
+Dec 15 07:14:36 fedora kernel: ACPI: bus type drm_connector registered
+Dec 15 07:14:36 fedora kernel: ahci 0000:03:00.0: AHCI vers 0001.0301, 32 command slots, 6 Gbps, SATA mode
+Dec 15 07:14:36 fedora kernel: ahci 0000:03:00.0: 2/2 ports implemented (port mask 0x3)
+Dec 15 07:14:36 fedora kernel: ahci 0000:03:00.0: flags: 64bit ncq sntf ilck pm led clo only pmp fbs pio slum part deso sadm sds 
+Dec 15 07:14:36 fedora kernel: scsi host0: ahci
+Dec 15 07:14:36 fedora kernel: scsi host1: ahci
+Dec 15 07:14:36 fedora kernel: ata1: SATA max UDMA/133 abar m2048@0xfc000000 port 0xfc000100 irq 39 lpm-pol 4
+Dec 15 07:14:36 fedora kernel: ata2: SATA max UDMA/133 abar m2048@0xfc000000 port 0xfc000180 irq 40 lpm-pol 4
+Dec 15 07:14:36 fedora kernel: CAN device driver interface
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.3: xHCI Host Controller
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.3: new USB bus registered, assigned bus number 1
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.3: hcc params 0x0268ffe5 hci version 0x110 quirks 0x0000020000000010
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.3: xHCI Host Controller
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.3: new USB bus registered, assigned bus number 2
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.3: Host supports USB 3.1 Enhanced SuperSpeed
+Dec 15 07:14:36 fedora kernel: usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.03
+Dec 15 07:14:36 fedora kernel: usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 15 07:14:36 fedora kernel: usb usb1: Product: xHCI Host Controller
+Dec 15 07:14:36 fedora kernel: usb usb1: Manufacturer: Linux 7.3.3-200.fc44.x86_64 xhci-hcd
+Dec 15 07:14:36 fedora kernel: usb usb1: SerialNumber: <REDACTED_SERIAL>:02:00.3
+Dec 15 07:14:36 fedora kernel: hub 1-0:1.0: USB hub found
+Dec 15 07:14:36 fedora kernel: hub 1-0:1.0: 4 ports detected
+Dec 15 07:14:36 fedora kernel: usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+Dec 15 07:14:36 fedora kernel: usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.03
+Dec 15 07:14:36 fedora kernel: usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 15 07:14:36 fedora kernel: usb usb2: Product: xHCI Host Controller
+Dec 15 07:14:36 fedora kernel: usb usb2: Manufacturer: Linux 7.3.3-200.fc44.x86_64 xhci-hcd
+Dec 15 07:14:36 fedora kernel: usb usb2: SerialNumber: <REDACTED_SERIAL>:02:00.3
+Dec 15 07:14:36 fedora kernel: hub 2-0:1.0: USB hub found
+Dec 15 07:14:36 fedora kernel: hub 2-0:1.0: 2 ports detected
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.4: xHCI Host Controller
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.4: new USB bus registered, assigned bus number 3
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.4: hcc params 0x0268ffe5 hci version 0x110 quirks 0x0000020000000010
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.4: xHCI Host Controller
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.4: new USB bus registered, assigned bus number 4
+Dec 15 07:14:36 fedora kernel: xhci_hcd 0000:02:00.4: Host supports USB 3.1 Enhanced SuperSpeed
+Dec 15 07:14:36 fedora kernel: usb usb3: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.03
+Dec 15 07:14:36 fedora kernel: usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 15 07:14:36 fedora kernel: usb usb3: Product: xHCI Host Controller
+Dec 15 07:14:36 fedora kernel: usb usb3: Manufacturer: Linux 7.3.3-200.fc44.x86_64 xhci-hcd
+Dec 15 07:14:36 fedora kernel: usb usb3: SerialNumber: <REDACTED_SERIAL>:02:00.4
+Dec 15 07:14:36 fedora kernel: hub 3-0:1.0: USB hub found
+Dec 15 07:14:36 fedora kernel: hub 3-0:1.0: 4 ports detected
+Dec 15 07:14:36 fedora kernel: usb usb4: We don't know the algorithms for LPM for this host, disabling LPM.
+Dec 15 07:14:36 fedora kernel: usb usb4: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.03
+Dec 15 07:14:36 fedora kernel: usb usb4: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 15 07:14:36 fedora kernel: usb usb4: Product: xHCI Host Controller
+Dec 15 07:14:36 fedora kernel: usb usb4: Manufacturer: Linux 7.3.3-200.fc44.x86_64 xhci-hcd
+Dec 15 07:14:36 fedora kernel: usb usb4: SerialNumber: <REDACTED_SERIAL>:02:00.4
+Dec 15 07:14:36 fedora kernel: hub 4-0:1.0: USB hub found
+Dec 15 07:14:36 fedora kernel: hub 4-0:1.0: 2 ports detected
+Dec 15 07:14:36 fedora kernel: usbcore: registered new interface driver usbserial_generic
+Dec 15 07:14:36 fedora kernel: usbserial: USB Serial support registered for generic
+Dec 15 07:14:36 fedora kernel: i8042: PNP: PS/2 Controller [PNP0303:KBC0] at 0x60,0x64 irq 1
+Dec 15 07:14:36 fedora kernel: i8042: PNP: PS/2 appears to have AUX port disabled, if this is incorrect please boot with i8042.nopnp
+Dec 15 07:14:36 fedora kernel: serio: i8042 KBD port at 0x60,0x64 irq 1
+Dec 15 07:14:36 fedora kernel: mousedev: PS/2 mouse device common for all mice
+Dec 15 07:14:36 fedora kernel: rtc_cmos PNP0B00:00: RTC can wake from S4
+Dec 15 07:14:36 fedora kernel: rtc_cmos PNP0B00:00: registered as rtc0
+Dec 15 07:14:36 fedora kernel: rtc_cmos PNP0B00:00: setting system clock to 2026-12-15T01:14:35 UTC (1797297275)
+Dec 15 07:14:36 fedora kernel: rtc_cmos PNP0B00:00: alarms up to one month, y3k, 114 bytes nvram
+Dec 15 07:14:36 fedora kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Dec 15 07:14:36 fedora kernel: device-mapper: uevent: version 1.0.3
+Dec 15 07:14:36 fedora kernel: device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+Dec 15 07:14:36 fedora kernel: amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+Dec 15 07:14:36 fedora kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+Dec 15 07:14:36 fedora kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+Dec 15 07:14:36 fedora kernel: fbcon: Deferring console take-over
+Dec 15 07:14:36 fedora kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+Dec 15 07:14:36 fedora kernel: ccp 0000:02:00.2: enabling device (0000 -> 0002)
+Dec 15 07:14:36 fedora kernel: ccp 0000:02:00.2: ccp: unable to access the device: you might be running a broken BIOS.
+Dec 15 07:14:36 fedora kernel: ccp 0000:02:00.2: tee enabled
+Dec 15 07:14:36 fedora kernel: ccp 0000:02:00.2: psp: TSME enabled
+Dec 15 07:14:36 fedora kernel: ccp 0000:02:00.2: psp enabled
+Dec 15 07:14:36 fedora kernel: hid: raw HID events driver (C) Jiri Kosina
+Dec 15 07:14:36 fedora kernel: usbcore: registered new interface driver usbhid
+Dec 15 07:14:36 fedora kernel: usbhid: USB HID core driver
+Dec 15 07:14:36 fedora kernel: drop_monitor: Initializing network drop monitor service
+Dec 15 07:14:36 fedora kernel: Initializing XFRM netlink socket
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_INET6 protocol family
+Dec 15 07:14:36 fedora kernel: Segment Routing with IPv6
+Dec 15 07:14:36 fedora kernel: RPL Segment Routing with IPv6
+Dec 15 07:14:36 fedora kernel: In-situ OAM (IOAM) with IPv6
+Dec 15 07:14:36 fedora kernel: mip6: Mobile IPv6
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_PACKET protocol family
+Dec 15 07:14:36 fedora kernel: can: controller area network core
+Dec 15 07:14:36 fedora kernel: NET: Registered PF_CAN protocol family
+Dec 15 07:14:36 fedora kernel: x86/amd: Previous system reset reason [0x00200800]: ACPI power state transition occurred
+Dec 15 07:14:36 fedora kernel: microcode: Current revision: 0x0860010f
+Dec 15 07:14:36 fedora kernel: resctrl: L3 allocation detected
+Dec 15 07:14:36 fedora kernel: resctrl: MB allocation detected
+Dec 15 07:14:36 fedora kernel: resctrl: L3 monitoring detected
+Dec 15 07:14:36 fedora kernel: IPI shorthand broadcast: enabled
+Dec 15 07:14:36 fedora kernel: sched_clock: Marking stable (909391810, 519053)->(931102274, -21191411)
+Dec 15 07:14:36 fedora kernel: registered taskstats version 1
+Dec 15 07:14:36 fedora kernel: input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input4
+Dec 15 07:14:36 fedora kernel: Loading compiled-in X.509 certificates
+Dec 15 07:14:36 fedora kernel: alg: No test for mldsa87 (mldsa87-lib)
+Dec 15 07:14:36 fedora kernel: Loaded X.509 cert 'Fedora kernel signing key: f672cfa8b3a6fdf9e7cacb82c839e4ff0b95692f'
+Dec 15 07:14:36 fedora kernel: Loaded X.509 cert 'Fedora IMA CA: a8a00c31663f853f9c6ff2564872e378af026b28'
+Dec 15 07:14:36 fedora kernel: Demotion targets for Node 0: null
+Dec 15 07:14:36 fedora kernel: page_owner is disabled
+Dec 15 07:14:36 fedora kernel: Key type .fscrypt registered
+Dec 15 07:14:36 fedora kernel: Key type fscrypt-provisioning registered
+Dec 15 07:14:36 fedora kernel: Btrfs loaded, zoned=yes, fsverity=yes
+Dec 15 07:14:36 fedora kernel: Key type big_key registered
+Dec 15 07:14:36 fedora kernel: Key type trusted registered
+Dec 15 07:14:36 fedora kernel: Key type encrypted registered
+Dec 15 07:14:36 fedora kernel: Loading compiled-in module X.509 certificates
+Dec 15 07:14:36 fedora kernel: Loaded X.509 cert 'Fedora kernel signing key: f672cfa8b3a6fdf9e7cacb82c839e4ff0b95692f'
+Dec 15 07:14:36 fedora kernel: ima: Allocated hash algorithm: sha256
+Dec 15 07:14:36 fedora kernel: usb 3-4: new high-speed USB device number 2 using xhci_hcd
+Dec 15 07:14:36 fedora kernel: usb 1-3: new full-speed USB device number 2 using xhci_hcd
+Dec 15 07:14:36 fedora kernel: ima: No architecture policies found
+Dec 15 07:14:36 fedora kernel: evm: Initialising EVM extended attributes:
+Dec 15 07:14:36 fedora kernel: evm: security.selinux
+Dec 15 07:14:36 fedora kernel: evm: security.SMACK64 (disabled)
+Dec 15 07:14:36 fedora kernel: evm: security.SMACK64EXEC (disabled)
+Dec 15 07:14:36 fedora kernel: evm: security.SMACK64TRANSMUTE (disabled)
+Dec 15 07:14:36 fedora kernel: evm: security.SMACK64MMAP (disabled)
+Dec 15 07:14:36 fedora kernel: evm: security.apparmor (disabled)
+Dec 15 07:14:36 fedora kernel: evm: security.ima
+Dec 15 07:14:36 fedora kernel: evm: security.capability
+Dec 15 07:14:36 fedora kernel: evm: HMAC attrs: 0x1
+Dec 15 07:14:36 fedora kernel: integrity: Loading X.509 certificate: UEFI:db
+Dec 15 07:14:36 fedora kernel: integrity: Loaded X.509 cert 'HP Inc.: HP UEFI Secure Boot DB 2017: d9c01b50cfcae89d3b05345c163aa76e5dd589e7'
+Dec 15 07:14:36 fedora kernel: integrity: Loading X.509 certificate: UEFI:db
+Dec 15 07:14:36 fedora kernel: integrity: Loaded X.509 cert 'Microsoft Windows Production PCA 2011: a92902398e16c49778cd90f99e4f9ae17c55af53'
+Dec 15 07:14:36 fedora kernel: integrity: Loading X.509 certificate: UEFI:db
+Dec 15 07:14:36 fedora kernel: integrity: Loaded X.509 cert 'Microsoft Corporation UEFI CA 2011: 13adbf4309bd82709c8cd54f316ed522988a1bd4'
+Dec 15 07:14:36 fedora kernel: alg: No test for 842 (842-scomp)
+Dec 15 07:14:36 fedora kernel: alg: No test for mldsa65 (mldsa65-lib)
+Dec 15 07:14:36 fedora kernel: alg: No test for mldsa44 (mldsa44-lib)
+Dec 15 07:14:36 fedora kernel: PM:   Magic number: 6:435:205
+Dec 15 07:14:36 fedora kernel: RAS: Correctable Errors collector initialized.
+Dec 15 07:14:36 fedora kernel: clk: Disabling unused clocks
+Dec 15 07:14:36 fedora kernel: PM: genpd: Disabling unused power domains
+Dec 15 07:14:36 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 07:14:36 fedora kernel: usb 3-4: New USB device found, idVendor=30c9, idProduct=000f, bcdDevice= 0.08
+Dec 15 07:14:36 fedora kernel: usb 1-3: New USB device found, idVendor=8087, idProduct=0029, bcdDevice= 0.01
+Dec 15 07:14:36 fedora kernel: usb 1-3: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+Dec 15 07:14:36 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 07:14:36 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 07:14:36 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 07:14:36 fedora kernel: ata2.00: ATA-10: MTFDDAV256MBF-1AN15ABHA, M6T3, max UDMA/133
+Dec 15 07:14:36 fedora kernel: ata2.00: 500118192 sectors, multi 16: LBA48 NCQ (depth 32), AA
+Dec 15 07:14:36 fedora kernel: ata2.00: Features: Trust Dev-Sleep DIPM NCQ-sndrcv
+Dec 15 07:14:36 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 07:14:36 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 07:14:36 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 07:14:36 fedora kernel: scsi 1:0:0:0: Direct-Access     ATA      MTFDDAV256MBF-1A M6T3 PQ: 0 ANSI: 5
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: Attached scsi generic sg0 type 0
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: [sda] 500118192 512-byte logical blocks: (256 GB/238 GiB)
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: [sda] 4096-byte physical blocks
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: [sda] Write Protect is off
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: [sda] Mode Sense: 00 3a 00 00
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: [sda] Preferred minimum I/O size 4096 bytes
+Dec 15 07:14:36 fedora kernel:  sda: sda1 sda2 sda3 sda4 sda5 sda6 sda7 sda8
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: [sda] supports TCG Opal
+Dec 15 07:14:36 fedora kernel: sd 1:0:0:0: [sda] Attached SCSI disk
+Dec 15 07:14:36 fedora kernel: Freeing unused decrypted memory: 2028K
+Dec 15 07:14:36 fedora kernel: Freeing unused kernel image (initmem) memory: 5372K
+Dec 15 07:14:36 fedora kernel: usb 3-4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 15 07:14:36 fedora kernel: Write protecting the kernel read-only data: 47104k
+Dec 15 07:14:36 fedora kernel: usb 3-4: Product: HP HD Camera
+Dec 15 07:14:36 fedora kernel: usb 3-4: Manufacturer: DJJHFA1BIEQ4NG
+Dec 15 07:14:36 fedora kernel: usb 3-4: SerialNumber: <REDACTED_SERIAL>.00.00
+Dec 15 07:14:36 fedora kernel: Freeing unused kernel image (text/rodata gap) memory: 1868K
+Dec 15 07:14:36 fedora kernel: Freeing unused kernel image (rodata/data gap) memory: 1500K
+Dec 15 07:14:36 fedora kernel: usb 1-4: new full-speed USB device number 3 using xhci_hcd
+Dec 15 07:14:36 fedora kernel: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+Dec 15 07:14:36 fedora kernel: Run /init as init process
+Dec 15 07:14:36 fedora kernel:   with arguments:
+Dec 15 07:14:36 fedora kernel:     /init
+Dec 15 07:14:36 fedora kernel:     rhgb
+Dec 15 07:14:36 fedora kernel:   with environment:
+Dec 15 07:14:36 fedora kernel:     HOME=/
+Dec 15 07:14:36 fedora kernel:     TERM=linux
+Dec 15 07:14:36 fedora systemd[1]: Successfully made /usr/ read-only.
+Dec 15 07:14:36 fedora systemd[1]: systemd 259.10-1.fc44 running in system mode (+PAM +AUDIT +SELINUX -APPARMOR +IMA +IPE +SMACK +SECCOMP -GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +SYSVINIT +LIBARCHIVE)
+Dec 15 07:14:36 fedora systemd[1]: Detected architecture x86-64.
+Dec 15 07:14:36 fedora systemd[1]: Running in initrd.
+Dec 15 07:14:36 fedora systemd[1]: No hostname configured, using default hostname.
+Dec 15 07:14:36 fedora systemd[1]: Hostname set to <fedora>.
+Dec 15 07:14:36 fedora kernel: usb 1-4: New USB device found, idVendor=06cb, idProduct=00df, bcdDevice= 0.00
+Dec 15 07:14:36 fedora kernel: tsc: Refined TSC clocksource calibration: 2096.050 MHz
+Dec 15 07:14:36 fedora kernel: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x1e369d297b6, max_idle_ns: 440795275709 ns
+Dec 15 07:14:36 fedora kernel: usb 1-4: New USB device strings: Mfr=0, Product=0, SerialNumber=1
+Dec 15 07:14:36 fedora kernel: usb 1-4: SerialNumber: <REDACTED_SERIAL>
+Dec 15 07:14:36 fedora kernel: clocksource: Switched to clocksource tsc
+Dec 15 07:14:36 fedora systemd[1]: bpf-restrict-fs: LSM BPF program attached
+Dec 15 07:14:36 fedora systemd[1]: /usr/lib/systemd/system/systemd-udevd.service:56: System call bpf cannot be resolved as libseccomp is not available, ignoring: Operation not supported
+Dec 15 07:14:36 fedora systemd[1]: Queued start job for default target initrd.target.
+Dec 15 07:14:36 fedora systemd[1]: Expecting device dev-disk-by\x2duuid-df901879\x2d1719\x2d4e1e\x2d9de0\x2ddd5bddd0b328.device - /dev/disk/by-uuid/df901879-1719-4e1e-9de0-dd5bddd0b328...
+Dec 15 07:14:36 fedora systemd[1]: Reached target initrd-usr-fs.target - Initrd /usr File System.
+Dec 15 07:14:36 fedora systemd[1]: Reached target slices.target - Slice Units.
+Dec 15 07:14:36 fedora systemd[1]: Reached target swap.target - Swaps.
+Dec 15 07:14:36 fedora systemd[1]: Reached target timers.target - Timer Units.
+Dec 15 07:14:36 fedora systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+Dec 15 07:14:36 fedora systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+Dec 15 07:14:36 fedora systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+Dec 15 07:14:36 fedora systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+Dec 15 07:14:36 fedora systemd[1]: Reached target sockets.target - Socket Units.
+Dec 15 07:14:36 fedora systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+Dec 15 07:14:36 fedora systemd[1]: memstrack.service - Memstrack Anylazing Service skipped, no trigger condition checks were met.
+Dec 15 07:14:36 fedora systemd[1]: Starting systemd-journald.service - Journal Service...
+Dec 15 07:14:36 fedora systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+Dec 15 07:14:36 fedora systemd[1]: systemd-pcrphase-initrd.service - TPM PCR Barrier (initrd) skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 15 07:14:36 fedora systemd[1]: Starting systemd-vconsole-setup.service - Virtual Console Setup...
+Dec 15 07:14:36 fedora systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+Dec 15 07:14:36 fedora systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+Dec 15 07:14:36 fedora systemd-journald[270]: Collecting audit messages is disabled.
+Dec 15 07:14:36 fedora kernel: PKCS7: Waived invalid module sig (has authattrs)
+Dec 15 07:14:36 fedora kernel: i2c_dev: i2c /dev entries driver
+Dec 15 07:14:36 fedora systemd[1]: Finished systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully.
+Dec 15 07:14:36 fedora systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+Dec 15 07:14:36 fedora kernel: fuse: init (API version 7.46)
+Dec 15 07:14:36 fedora systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+Dec 15 07:14:36 fedora systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+Dec 15 07:14:36 fedora systemd[1]: Finished systemd-sysctl.service - Apply Kernel Variables.
+Dec 15 07:14:36 fedora systemd[1]: Finished systemd-vconsole-setup.service - Virtual Console Setup.
+Dec 15 07:14:36 fedora systemd[1]: Starting dracut-cmdline-ask.service - dracut ask for additional cmdline parameters...
+Dec 15 07:14:36 fedora systemd[1]: Finished systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+Dec 15 07:14:36 fedora systemd[1]: Started systemd-journald.service - Journal Service.
+Dec 15 07:14:36 fedora kernel: clocksource: Watchdog remote CPU 2 read timed out
+Dec 15 07:14:36 fedora kernel: sp5100_tco: SP5100/SB800 TCO WatchDog Timer Driver
+Dec 15 07:14:36 fedora kernel: sp5100-tco sp5100-tco: Using 0xfeb00000 for watchdog MMIO address
+Dec 15 07:14:36 fedora kernel: ACPI: bus type thunderbolt registered
+Dec 15 07:14:36 fedora kernel: sp5100-tco sp5100-tco: initialized. heartbeat=60 sec (nowayout=0)
+Dec 15 07:14:36 fedora kernel: BTRFS: device label fedora devid 2 transid 192185 /dev/sda2 (8:2) scanned by (udev-worker) (386)
+Dec 15 07:14:36 fedora kernel: BTRFS: device label fedora devid 1 transid 192185 /dev/sda8 (8:8) scanned by (udev-worker) (387)
+Dec 15 07:14:36 fedora kernel: wmi_bus wmi_bus-PNP0C14:00: [Firmware Info]: DF4E63B6-3BBC-4858-9737-C74F82F821F3 has zero instances
+Dec 15 07:14:36 fedora kernel: wmi_bus wmi_bus-PNP0C14:00: [Firmware Info]: 8F1F6436-9F42-42C8-BADC-0E9424F20C9A has zero instances
+Dec 15 07:14:36 fedora kernel: i2c_hid_acpi i2c-ELAN2513:00: i2c_hid_get_input: IRQ triggered but there's no data
+Dec 15 07:14:36 fedora kernel: input: ELAN2513:00 04F3:2A5F Touchscreen as /devices/platform/AMDI0010:02/i2c-2/i2c-ELAN2513:00/0018:04F3:2A5F.0001/input/input5
+Dec 15 07:14:36 fedora kernel: input: ELAN2513:00 04F3:2A5F as /devices/platform/AMDI0010:02/i2c-2/i2c-ELAN2513:00/0018:04F3:2A5F.0001/input/input6
+Dec 15 07:14:36 fedora kernel: input: ELAN2513:00 04F3:2A5F as /devices/platform/AMDI0010:02/i2c-2/i2c-ELAN2513:00/0018:04F3:2A5F.0001/input/input7
+Dec 15 07:14:36 fedora kernel: hid-generic 0018:04F3:2A5F.0001: input,hidraw0: I2C HID v1.00 Device [ELAN2513:00 04F3:2A5F] on i2c-ELAN2513:00
+Dec 15 07:14:37 fedora kernel: input: ELAN2513:00 04F3:2A5F as /devices/platform/AMDI0010:02/i2c-2/i2c-ELAN2513:00/0018:04F3:2A5F.0001/input/input9
+Dec 15 07:14:37 fedora kernel: input: ELAN2513:00 04F3:2A5F UNKNOWN as /devices/platform/AMDI0010:02/i2c-2/i2c-ELAN2513:00/0018:04F3:2A5F.0001/input/input10
+Dec 15 07:14:37 fedora kernel: input: ELAN2513:00 04F3:2A5F UNKNOWN as /devices/platform/AMDI0010:02/i2c-2/i2c-ELAN2513:00/0018:04F3:2A5F.0001/input/input11
+Dec 15 07:14:37 fedora kernel: hid-multitouch 0018:04F3:2A5F.0001: input,hidraw0: I2C HID v1.00 Device [ELAN2513:00 04F3:2A5F] on i2c-ELAN2513:00
+Dec 15 07:14:37 fedora kernel: input: SYNA30B0:00 06CB:CE08 as /devices/platform/AMDI0010:00/i2c-0/i2c-SYNA30B0:00/0018:06CB:CE08.0002/input/input13
+Dec 15 07:14:37 fedora kernel: input: SYNA30B0:00 06CB:CE08 as /devices/platform/AMDI0010:00/i2c-0/i2c-SYNA30B0:00/0018:06CB:CE08.0002/input/input14
+Dec 15 07:14:37 fedora kernel: input: SYNA30B0:00 06CB:CE08 as /devices/platform/AMDI0010:00/i2c-0/i2c-SYNA30B0:00/0018:06CB:CE08.0002/input/input16
+Dec 15 07:14:37 fedora kernel: hid-multitouch 0018:06CB:CE08.0002: input,hidraw1: I2C HID v1.00 Mouse [SYNA30B0:00 06CB:CE08] on i2c-SYNA30B0:00
+Dec 15 07:14:37 fedora kernel: ACPI: video: Video Device [GFX0] (multi-head: yes  rom: no  post: no)
+Dec 15 07:14:37 fedora kernel: input: Video Bus as /devices/pci0000:00/0000:00:08.1/acpi.video_bus.0/input/input21
+Dec 15 07:14:37 fedora kernel: BTRFS info (device sda8): first mount of filesystem df901879-1719-4e1e-9de0-dd5bddd0b328
+Dec 15 07:14:37 fedora kernel: BTRFS info (device sda8): using crc32c checksum algorithm
+Dec 15 07:14:37 fedora kernel: BTRFS info (device sda8): enabling ssd optimizations
+Dec 15 07:14:37 fedora kernel: BTRFS info (device sda8): turning on async discard
+Dec 15 07:14:37 fedora kernel: BTRFS info (device sda8): enabling free space tree
+Dec 15 07:14:42 fedora kernel: amdgpu: Virtual CRAT table created for CPU
+Dec 15 07:14:42 fedora kernel: amdgpu: Topology: Add CPU node
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: initializing kernel modesetting (RENOIR 0x1002:0x1636 0x103C:0x8760 0xD3).
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: register mmio base: 0xFC400000
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: register mmio size: 524288
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 0 <common_v2_0_0> (soc15_common)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 1 <gmc_v9_0_0> (gmc_v9_0)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 2 <ih_v4_0_0> (vega10_ih)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 3 <psp_v12_0_0> (psp)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 4 <smu_v12_0_0> (smu)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 5 <dce_v1_0_0> (dm)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 6 <gfx_v9_0_0> (gfx_v9_0)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 7 <sdma_v4_0_0> (sdma_v4_0)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 8 <vcn_v2_0_0> (vcn_v2_0)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: detected ip block number 9 <jpeg_v2_0_0> (jpeg_v2_0)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: Fetched VBIOS from VFCT
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] ATOM BIOS: 113-RENOIR-037, build: 603187  , ver: 017.010.000.031.000000, 2022/02/23
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: vgaarb: deactivate vga console
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: Trusted Memory Zone (TMZ) feature enabled
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: vm size is 262144 GB, 4 levels, block size is 9-bit, fragment size is 9-bit
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: VRAM: 512M 0x000000F400000000 - 0x000000F41FFFFFFF (512M used)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: GART: 1024M 0x0000000000000000 - 0x000000003FFFFFFF
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] Detected VRAM RAM=512M, BAR=512M
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] RAM width 64bits DDR4
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0:  512M of VRAM memory ready
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0:  7648M of GTT memory ready.
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] GART: num cpu pages 262144, num gpu pages 262144
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] Loading DMUB firmware via PSP: version=0x0101002B
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [VCN instance 0] Found VCN firmware Version ENC: 1.24 DEC: 8 VEP: 0 Revision: 18
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: reserve 0x400000 from 0xf41f800000 for PSP TMR
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: RAS: optional ras ta ucode is not available
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: RAP: optional rap ta ucode is not available
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: psp gfx command LOAD_TA(0x1) failed and response status is (0x7)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: smu driver if version = 0x0000000e, smu fw if version = 0x0000000e, smu fw program = 0, smu fw version = 0x00376000 (55.96.0)
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: SMU is initialized successfully!
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] Display Core v3.2.392 initialized on DCN 2.1
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] DP-HDMI FRL PCON supported
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] DMUB hardware initialized: version=0x0101002B
+Dec 15 07:14:42 fedora kernel: amdgpu 0000:02:00.0: [drm] Using ACPI provided EDID for eDP-1
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: kiq ring mec 2 pipe 1 q 0
+Dec 15 07:14:43 fedora kernel: kfd kfd: Allocated 3969056 bytes on gart
+Dec 15 07:14:43 fedora kernel: kfd kfd: Total number of KFD nodes to be created: 1
+Dec 15 07:14:43 fedora kernel: amdgpu: Virtual CRAT table created for GPU
+Dec 15 07:14:43 fedora kernel: amdgpu: Topology: Add GPU node [0x1002:0x1636]
+Dec 15 07:14:43 fedora kernel: kfd kfd: added device 1002:1636
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: SE 1, SH per SE 1, CU per SH 8, active_cu_number 6
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: Runtime PM not available
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: [drm] Using custom brightness curve
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: [drm] Registered 4 planes with drm panic
+Dec 15 07:14:43 fedora kernel: [drm] Initialized amdgpu 3.64.0 for 0000:02:00.0 on minor 1
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: [drm] Failed to setup vendor infoframe on connector HDMI-A-1: -22
+Dec 15 07:14:43 fedora kernel: fbcon: amdgpudrmfb (fb0) is primary device
+Dec 15 07:14:43 fedora kernel: fbcon: Deferring console take-over
+Dec 15 07:14:43 fedora kernel: amdgpu 0000:02:00.0: [drm] fb0: amdgpudrmfb frame buffer device
+Dec 15 01:14:44 fedora systemd-journald[270]: Received SIGTERM from PID 1 (systemd).
+Dec 15 01:14:44 fedora kernel: audit: type=1404 audit(1797297283.346:2): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+Dec 15 01:14:44 fedora kernel: SELinux:  Permission firmware_load in class system not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux:  Permission kexec_image_load in class system not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux:  Permission kexec_initramfs_load in class system not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux:  Permission policy_load in class system not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux:  Permission x509_certificate_load in class system not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux:  Permission map_create_as in class bpf not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux:  Permission prog_load_as in class bpf not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux:  Permission allowed in class io_uring not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux:  Class memfd_file not defined in policy.
+Dec 15 01:14:44 fedora kernel: SELinux: the above unknown classes and permissions will be allowed
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability network_peer_controls=1
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability open_perms=1
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability extended_socket_class=1
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability always_check_network=0
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability cgroup_seclabel=1
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability nnp_nosuid_transition=1
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability genfs_seclabel_symlinks=1
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability ioctl_skip_cloexec=0
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability userspace_initial_context=0
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability netlink_xperm=0
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability netif_wildcard=0
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability genfs_seclabel_wildcard=0
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability functionfs_seclabel=0
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability memfd_class=0
+Dec 15 01:14:44 fedora kernel: SELinux:  policy capability bpf_token_perms=0
+Dec 15 01:14:44 fedora kernel: audit: type=1403 audit(1797297283.449:3): auid=4294967295 ses=4294967295 lsm=selinux res=1
+Dec 15 01:14:44 fedora systemd[1]: Successfully loaded SELinux policy in 105.470ms.
+Dec 15 01:14:44 fedora systemd[1]: RTC configured in localtime, applying delta of 360 minutes to system time.
+Dec 15 01:14:44 fedora systemd[1]: Relabeled /dev/, /dev/shm/, /run/ in 14.598ms.
+Dec 15 01:14:44 fedora systemd[1]: systemd 259.10-1.fc44 running in system mode (+PAM +AUDIT +SELINUX -APPARMOR +IMA +IPE +SMACK +SECCOMP -GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +SYSVINIT +LIBARCHIVE)
+Dec 15 01:14:44 fedora systemd[1]: Detected architecture x86-64.
+Dec 15 01:14:44 fedora systemd[1]: bpf-restrict-fs: LSM BPF program attached
+Dec 15 01:14:44 fedora kernel: zram: Added device: zram0
+Dec 15 01:14:44 fedora kernel: audit: type=1400 audit(1797275684.492:4): avc:  denied  { getattr } for  pid=1 comm="systemd" path="socket:[4812]" dev="sockfs" ino=4812 scontext=system_u:system_r:init_t:s0 tcontext=system_u:system_r:kernel_t:s0 tclass=netlink_kobject_uevent_socket permissive=0
+Dec 15 01:14:44 fedora systemd[1]: initrd-switch-root.service: Deactivated successfully.
+Dec 15 01:14:44 fedora systemd[1]: Stopped initrd-switch-root.service - Switch Root.
+Dec 15 01:14:44 fedora systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+Dec 15 01:14:44 fedora systemd[1]: Created slice machine.slice - Virtual Machine and Container Slice.
+Dec 15 01:14:44 fedora systemd[1]: Created slice system-getty.slice - Slice /system/getty.
+Dec 15 01:14:44 fedora systemd[1]: Created slice system-systemd\x2dfsck.slice - Slice /system/systemd-fsck.
+Dec 15 01:14:44 fedora systemd[1]: Created slice system-systemd\x2dzram\x2dsetup.slice - Slice /system/systemd-zram-setup.
+Dec 15 01:14:44 fedora systemd[1]: Created slice user.slice - User and Session Slice.
+Dec 15 01:14:44 fedora systemd[1]: systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch skipped, unmet condition check ConditionPathExists=!/run/plymouth/pid
+Dec 15 01:14:44 fedora systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+Dec 15 01:14:44 fedora systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+Dec 15 01:14:44 fedora systemd[1]: Expecting device dev-disk-by\x2duuid-41ceb3d8\x2dfb60\x2d409f\x2da37e\x2d506818ddf71a.device - /dev/disk/by-uuid/41ceb3d8-fb60-409f-a37e-506818ddf71a...
+Dec 15 01:14:44 fedora systemd[1]: Expecting device dev-disk-by\x2duuid-8AEC\x2d1620.device - /dev/disk/by-uuid/8AEC-1620...
+Dec 15 01:14:44 fedora systemd[1]: Expecting device dev-disk-by\x2duuid-df901879\x2d1719\x2d4e1e\x2d9de0\x2ddd5bddd0b328.device - /dev/disk/by-uuid/df901879-1719-4e1e-9de0-dd5bddd0b328...
+Dec 15 01:14:44 fedora systemd[1]: Expecting device dev-zram0.device - /dev/zram0...
+Dec 15 01:14:44 fedora systemd[1]: Reached target getty.target - Login Prompts.
+Dec 15 01:14:44 fedora systemd[1]: Reached target imports.target - Image Downloads.
+Dec 15 01:14:44 fedora systemd[1]: Stopped target initrd-switch-root.target - Switch Root.
+Dec 15 01:14:44 fedora systemd[1]: Stopped target initrd-fs.target - Initrd File Systems.
+Dec 15 01:14:44 fedora systemd[1]: Stopped target initrd-root-fs.target - Initrd Root File System.
+Dec 15 01:14:44 fedora systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+Dec 15 01:14:44 fedora systemd[1]: Reached target slices.target - Slice Units.
+Dec 15 01:14:44 fedora systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+Dec 15 01:14:44 fedora systemd[1]: Listening on dm-event.socket - Device-mapper event daemon FIFOs.
+Dec 15 01:14:44 fedora systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-ask-password.socket - Query the User Interactively for a Password.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-coredump.socket - Process Core Dump Socket.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-journald-audit.socket - Journal Audit Socket.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-mute-console.socket - Console Output Muting Service Socket.
+Dec 15 01:14:44 fedora systemd[1]: systemd-pcrextend.socket - TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 15 01:14:44 fedora systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-repart.socket - Disk Repartitioning Service Socket.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-resolved-monitor.socket - Resolve Monitor Varlink Socket.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-resolved-varlink.socket - Resolve Service Varlink Socket.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-udevd-varlink.socket - udev Varlink Socket.
+Dec 15 01:14:44 fedora systemd[1]: Listening on systemd-userdbd.socket - User Database Manager Socket.
+Dec 15 01:14:44 fedora systemd[1]: Mounting dev-binderfs.mount - Mount binderfs partition...
+Dec 15 01:14:44 fedora systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+Dec 15 01:14:44 fedora systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+Dec 15 01:14:44 fedora systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+Dec 15 01:14:44 fedora systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+Dec 15 01:14:44 fedora systemd[1]: auth-rpcgss-module.service - Kernel Module supporting RPCSEC_GSS skipped, unmet condition check ConditionPathExists=/etc/krb5.keytab
+Dec 15 01:14:44 fedora systemd[1]: fips-crypto-policy-overlay.service - Bind-mount FIPS crypto-policy in FIPS mode skipped, unmet condition check ConditionKernelCommandLine=fips=1
+Dec 15 01:14:44 fedora systemd[1]: iscsi-starter.service skipped, unmet condition check ConditionDirectoryNotEmpty=/var/lib/iscsi/nodes
+Dec 15 01:14:44 fedora systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+Dec 15 01:14:44 fedora systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+Dec 15 01:14:44 fedora systemd[1]: modprobe@configfs.service - Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+Dec 15 01:14:44 fedora systemd[1]: modprobe@drm.service - Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+Dec 15 01:14:44 fedora systemd[1]: modprobe@fuse.service - Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+Dec 15 01:14:44 fedora systemd[1]: Mounting sys-fs-fuse-connections.mount - FUSE Control File System...
+Dec 15 01:14:44 fedora systemd[1]: plymouth-switch-root.service: Deactivated successfully.
+Dec 15 01:14:44 fedora systemd[1]: Stopped plymouth-switch-root.service - Plymouth switch root service.
+Dec 15 01:14:44 fedora systemd[1]: systemd-boot-clear-sysfail.service - Clear SysFail Entry If The Boot Is Successful skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/LoaderEntrySysFail-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f
+Dec 15 01:14:44 fedora systemd[1]: systemd-fsck-root.service: Deactivated successfully.
+Dec 15 01:14:44 fedora systemd[1]: Stopped systemd-fsck-root.service - File System Check on Root Device.
+Dec 15 01:14:44 fedora systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-journald.service - Journal Service...
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-network-generator.service - Generate Network Units from Kernel Command Line...
+Dec 15 01:14:44 fedora systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+Dec 15 01:14:44 fedora systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 15 01:14:44 fedora systemd[1]: systemd-pcrnvdone.service - TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionPathExists=/etc/initrd-release
+Dec 15 01:14:44 fedora systemd[1]: Reached target cryptsetup.target - Local Encrypted Volumes.
+Dec 15 01:14:44 fedora systemd[1]: systemd-pcrproduct.service - TPM NvPCR Product ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+Dec 15 01:14:44 fedora systemd[1]: Mounted dev-binderfs.mount - Mount binderfs partition.
+Dec 15 01:14:44 fedora systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+Dec 15 01:14:44 fedora systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+Dec 15 01:14:44 fedora systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+Dec 15 01:14:44 fedora systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+Dec 15 01:14:44 fedora systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+Dec 15 01:14:44 fedora systemd[1]: Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+Dec 15 01:14:44 fedora systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+Dec 15 01:14:44 fedora systemd[1]: Finished systemd-network-generator.service - Generate Network Units from Kernel Command Line.
+Dec 15 01:14:44 fedora kernel: BTRFS info (device sda8 state M): use zstd compression, level 1
+Dec 15 01:14:44 fedora systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+Dec 15 01:14:44 fedora systemd[1]: iscsi-onboot.service - Special handling of early boot iSCSI sessions skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/class/iscsi_session
+Dec 15 01:14:44 fedora systemd[1]: systemd-hwdb-update.service - Rebuild Hardware Database skipped, unmet condition check ConditionNeedsUpdate=/etc
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-random-seed.service - Load/Save OS Random Seed...
+Dec 15 01:14:44 fedora systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+Dec 15 01:14:44 fedora systemd[1]: systemd-tpm2-setup.service - TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+Dec 15 01:14:44 fedora systemd-journald[618]: Collecting audit messages is enabled.
+Dec 15 01:14:44 fedora systemd-journald[618]: /run/log/journal/3d52d6082c15496b840bed2cdfc94c54/system.journal: Realtime clock jumped backwards relative to last journal entry, rotating.
+Dec 15 01:14:44 fedora systemd[1]: Finished systemd-udev-load-credentials.service - Load udev Rules from Credentials.
+Dec 15 01:14:44 fedora kernel: audit: type=1130 audit(1797275684.628:5): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-udev-load-credentials comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+Dec 15 01:14:44 fedora systemd[1]: Started systemd-journald.service - Journal Service.
+Dec 15 01:14:44 fedora kernel: audit: type=1130 audit(1797275684.629:6): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-journald comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+Dec 15 01:14:45 fedora systemd-journald[618]: Received client request to flush runtime journal.
+Dec 15 01:14:45 fedora kernel: audit: type=1130 audit(1797275684.659:7): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-random-seed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+Dec 15 01:14:45 fedora kernel: audit: type=1130 audit(1797275684.660:8): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=systemd-sysctl comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+Dec 15 01:14:45 fedora kernel: audit: type=1130 audit(1797275684.660:9): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=system_u:system_r:init_t:s0 msg='unit=lvm2-monitor comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+Dec 15 01:14:45 fedora kernel: audit: type=1334 audit(1797275684.664:10): prog-id=48 op=LOAD
+Dec 15 01:14:45 fedora kernel: audit: type=1334 audit(1797275684.664:11): prog-id=49 op=LOAD
+Dec 15 01:14:45 fedora systemd-journald[618]: /var/log/journal/3d52d6082c15496b840bed2cdfc94c54/system.journal: Realtime clock jumped backwards relative to last journal entry, rotating.
+Dec 15 01:14:45 fedora systemd-journald[618]: Rotating system journal.
+Dec 15 01:14:45 fedora kernel: [drm] pre_validate_dsc:1797 MST_DSC dsc precompute is not needed
+Dec 15 01:14:45 fedora kernel: zram0: detected capacity change from 0 to 16777216
+Dec 15 01:14:45 fedora kernel: Adding 8388604k swap on /dev/zram0.  Priority:100 extents:1 across:8388604k SSDsc
+Dec 15 01:14:45 fedora kernel: input: Wireless hotkeys as /devices/virtual/input/input22
+Dec 15 01:14:45 fedora kernel: ACPI Warning: SystemIO range 0x0000000000000B00-0x0000000000000B08 conflicts with OpRegion 0x0000000000000B00-0x0000000000000B06 (\_SB.PCI0.SMBS.SMBO) (20260408/utaddress-204)
+Dec 15 01:14:45 fedora kernel: ACPI: OSL: Resource conflict; ACPI support missing from driver?
+Dec 15 01:14:45 fedora kernel: acpi_cpufreq: overriding BIOS provided _PSD data
+Dec 15 01:14:45 fedora kernel: input: PC Speaker as /devices/platform/pcspkr/input/input23
+Dec 15 01:14:45 fedora kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+Dec 15 01:14:45 fedora kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+Dec 15 01:14:45 fedora kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+Dec 15 01:14:45 fedora kernel: RAPL PMU: API unit is 2^-32 Joules, 2 fixed counters, 163840 ms ovfl timer
+Dec 15 01:14:45 fedora kernel: RAPL PMU: hw unit of domain package 2^-16 Joules
+Dec 15 01:14:45 fedora kernel: RAPL PMU: hw unit of domain core 2^-16 Joules
+Dec 15 01:14:45 fedora kernel: hp_wmi: query 0x4 returned error 0x5
+Dec 15 01:14:45 fedora kernel: input: HP WMI hotkeys as /devices/virtual/input/input24
+Dec 15 01:14:45 fedora kernel: iwlwifi 0000:01:00.0: enabling device (0000 -> 0002)
+Dec 15 01:14:45 fedora kernel: hp-wmi hp-wmi: Failed to apply initial fan settings: -22
+Dec 15 01:14:45 fedora kernel: iwlwifi 0000:01:00.0: Detected crf-id 0x3617, cnv-id 0x100530 wfpm id 0x80000000
+Dec 15 01:14:45 fedora kernel: iwlwifi 0000:01:00.0: PCI dev 2723/0084, rev=0x340, rfid=0x10a100
+Dec 15 01:14:45 fedora kernel: iwlwifi 0000:01:00.0: Detected Intel(R) Wi-Fi 6 AX200 160MHz
+Dec 15 01:14:45 fedora kernel: iwlwifi 0000:01:00.0: loaded firmware version 77.563a6e92.0 cc-a0-77.ucode op_mode iwlmvm
+Dec 15 01:14:45 fedora kernel: snd_rn_pci_acp3x 0000:02:00.5: enabling device (0000 -> 0002)
+Dec 15 01:14:45 fedora kernel: kvm_amd: TSC scaling supported
+Dec 15 01:14:45 fedora kernel: kvm_amd: Nested Virtualization enabled
+Dec 15 01:14:45 fedora kernel: kvm_amd: Nested Paging enabled
+Dec 15 01:14:45 fedora kernel: kvm_amd: LBR virtualization supported
+Dec 15 01:14:45 fedora kernel: kvm_amd: Virtual VMLOAD VMSAVE supported
+Dec 15 01:14:45 fedora kernel: kvm_amd: Virtual GIF supported
+Dec 15 01:14:45 fedora kernel: mc: Linux media interface: v0.10
+Dec 15 01:14:45 fedora kernel: MCE: In-kernel MCE decoding enabled.
+Dec 15 01:14:45 fedora kernel: hp_bioscfg: Prerequisites size value exceeded the maximum number of elements supported or data may be malformed
+Dec 15 01:14:45 fedora kernel: videodev: Linux video capture interface: v2.00
+Dec 15 01:14:45 fedora kernel: Bluetooth: Core ver 2.22
+Dec 15 01:14:45 fedora kernel: NET: Registered PF_BLUETOOTH protocol family
+Dec 15 01:14:45 fedora kernel: Bluetooth: HCI device and connection manager initialized
+Dec 15 01:14:45 fedora kernel: Bluetooth: HCI socket layer initialized
+Dec 15 01:14:45 fedora kernel: Bluetooth: L2CAP socket layer initialized
+Dec 15 01:14:45 fedora kernel: Bluetooth: SCO socket layer initialized
+Dec 15 01:14:45 fedora kernel: intel_rapl_common: Found RAPL domain package
+Dec 15 01:14:45 fedora kernel: intel_rapl_common: Found RAPL domain core
+Dec 15 01:14:45 fedora kernel: uvcvideo 3-4:1.0: Found UVC 1.50 device HP HD Camera (30c9:000f)
+Dec 15 01:14:45 fedora kernel: usbcore: registered new interface driver btusb
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: Bootloader revision 0.3 build 0 week 24 2017
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: Device revision is 1
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: Secure boot is enabled
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: OTP lock is enabled
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: API lock is enabled
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: Debug lock is disabled
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: Minimum firmware build 1 week 10 2014
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: Found device firmware: intel/ibt-20-1-3.sfi
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: Boot Address: 0x24800
+Dec 15 01:14:45 fedora kernel: Bluetooth: hci0: Firmware Version: 193-33.24
+Dec 15 01:14:45 fedora kernel: snd_hda_intel 0000:02:00.1: enabling device (0000 -> 0002)
+Dec 15 01:14:45 fedora kernel: snd_hda_intel 0000:02:00.6: enabling device (0000 -> 0002)
+Dec 15 01:14:45 fedora kernel: snd_hda_intel 0000:02:00.1: bound 0000:02:00.0 (ops amdgpu_dm_audio_component_bind_ops [amdgpu])
+Dec 15 01:14:45 fedora kernel: input: HD-Audio Generic HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:08.1/0000:02:00.1/sound/card0/input25
+Dec 15 01:14:45 fedora kernel: input: HD-Audio Generic HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:08.1/0000:02:00.1/sound/card0/input26
+Dec 15 01:14:45 fedora kernel: input: HD-Audio Generic HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:08.1/0000:02:00.1/sound/card0/input27
+Dec 15 01:14:45 fedora kernel: input: HD-Audio Generic HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:08.1/0000:02:00.1/sound/card0/input28
+Dec 15 01:14:45 fedora kernel: uvcvideo 3-4:1.2: Found UVC 1.50 device HP HD Camera (30c9:000f)
+Dec 15 01:14:45 fedora kernel: snd_hda_codec_alc269 hdaudioC1D0: ALC285: picked fixup  for PCI SSID 103c:8760
+Dec 15 01:14:45 fedora kernel: snd_hda_codec_alc269 hdaudioC1D0: autoconfig for ALC285: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:speaker
+Dec 15 01:14:45 fedora kernel: snd_hda_codec_alc269 hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+Dec 15 01:14:45 fedora kernel: snd_hda_codec_alc269 hdaudioC1D0:    hp_outs=1 (0x21/0x0/0x0/0x0/0x0)
+Dec 15 01:14:45 fedora kernel: snd_hda_codec_alc269 hdaudioC1D0:    mono: mono_out=0x0
+Dec 15 01:14:45 fedora kernel: snd_hda_codec_alc269 hdaudioC1D0:    inputs:
+Dec 15 01:14:45 fedora kernel: snd_hda_codec_alc269 hdaudioC1D0:      Internal Mic=0x12
+Dec 15 01:14:45 fedora kernel: snd_hda_codec_alc269 hdaudioC1D0:      Mic=0x19
+Dec 15 01:14:45 fedora kernel: usbcore: registered new interface driver uvcvideo
+Dec 15 01:14:46 fedora kernel: iwlwifi 0000:01:00.0: Detected RF HR B3, rfid=0x10a100
+Dec 15 01:14:46 fedora kernel: iwlwifi 0000:01:00.0: base HW address: <REDACTED_MAC>
+Dec 15 01:14:46 fedora kernel: iwlwifi 0000:01:00.0 wlp1s0: renamed from wlan0
+Dec 15 01:14:46 fedora kernel: EXT4-fs (sda7): mounted filesystem 41ceb3d8-fb60-409f-a37e-506818ddf71a r/w with ordered data mode. Quota mode: none.
+Dec 15 01:14:46 fedora kernel: input: HDA Digital PCBeep as /devices/pci0000:00/0000:00:08.1/0000:02:00.6/sound/card1/input29
+Dec 15 01:14:46 fedora kernel: input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:02:00.6/sound/card1/input30
+Dec 15 01:14:46 fedora kernel: input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:02:00.6/sound/card1/input31
+Dec 15 01:14:47 fedora kernel: Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+Dec 15 01:14:47 fedora kernel: Bluetooth: BNEP filters: protocol multicast
+Dec 15 01:14:47 fedora kernel: Bluetooth: BNEP socket layer initialized
+Dec 15 01:14:47 fedora kernel: Bluetooth: hci0: Waiting for firmware download to complete
+Dec 15 01:14:47 fedora kernel: Bluetooth: hci0: Firmware loaded in 1507605 usecs
+Dec 15 01:14:47 fedora kernel: Bluetooth: hci0: Waiting for device to boot
+Dec 15 01:14:47 fedora kernel: Bluetooth: hci0: Device booted in 14619 usecs
+Dec 15 01:14:47 fedora kernel: Bluetooth: hci0: Found Intel DDC parameters: intel/ibt-20-1-3.ddc
+Dec 15 01:14:47 fedora kernel: Bluetooth: hci0: Applying Intel DDC parameters completed
+Dec 15 01:14:47 fedora kernel: Bluetooth: hci0: Firmware revision 0.3 build 193 week 33 2024
+Dec 15 01:14:47 fedora kernel: Bluetooth: hci0: HCI LE Coded PHY feature bit is set, but its usage is not supported.
+Dec 15 01:14:47 fedora kernel: NET: Registered PF_QIPCRTR protocol family
+Dec 15 01:14:47 fedora kernel: Bluetooth: MGMT ver 1.23
+Dec 15 01:14:47 fedora kernel: RPC: Registered named UNIX socket transport module.
+Dec 15 01:14:47 fedora kernel: RPC: Registered udp transport module.
+Dec 15 01:14:47 fedora kernel: RPC: Registered tcp transport module.
+Dec 15 01:14:47 fedora kernel: RPC: Registered tcp-with-tls transport module.
+Dec 15 01:14:47 fedora kernel: RPC: Registered tcp NFSv4.1 backchannel transport module.
+Dec 15 01:14:51 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:14:51 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:14:51 fedora kernel: wlp1s0: authenticated
+Dec 15 01:14:51 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:14:51 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=1)
+Dec 15 01:14:51 fedora kernel: wlp1s0: associated
+Dec 15 01:14:51 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 01:14:53 fedora kernel: Bluetooth: RFCOMM TTY layer initialized
+Dec 15 01:14:53 fedora kernel: Bluetooth: RFCOMM socket layer initialized
+Dec 15 01:14:53 fedora kernel: Bluetooth: RFCOMM ver 1.11
+Dec 15 01:14:56 fedora kernel: rfkill: input handler disabled
+Dec 15 01:14:57 fedora kernel: usb 1-4: reset full-speed USB device number 3 using xhci_hcd
+Dec 15 01:15:05 fedora kernel: rfkill: input handler enabled
+Dec 15 01:15:09 fedora kernel: rfkill: input handler disabled
+Dec 15 01:15:19 fedora kernel: input: Meetion_ms1 Mouse as /devices/virtual/misc/uhid/0005:32C2:0012.0003/input/input32
+Dec 15 01:15:19 fedora kernel: input: Meetion_ms1 Keyboard as /devices/virtual/misc/uhid/0005:32C2:0012.0003/input/input33
+Dec 15 01:15:19 fedora kernel: hid-generic 0005:32C2:0012.0003: input,hidraw2: BLUETOOTH HID v1.00 Mouse [Meetion_ms1] on <REDACTED_MAC>
+Dec 15 01:15:29 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 01:15:30 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 01:15:30 fedora kernel: Filesystems sync: 0.325 seconds
+Dec 15 01:15:33 fedora kernel: Freezing user space processes
+Dec 15 01:15:33 fedora kernel: Freezing user space processes completed (elapsed 0.001 seconds)
+Dec 15 01:15:33 fedora kernel: OOM killer disabled.
+Dec 15 01:15:33 fedora kernel: Freezing remaining freezable tasks
+Dec 15 01:15:33 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Dec 15 01:15:33 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 01:15:33 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 01:15:33 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 01:15:33 fedora kernel: PM: suspend devices took 0.403 seconds
+Dec 15 01:15:33 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 01:15:33 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 01:15:33 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 01:15:33 fedora kernel: PM: resume devices took 0.154 seconds
+Dec 15 01:15:33 fedora kernel: OOM killer enabled.
+Dec 15 01:15:33 fedora kernel: Restarting tasks: Starting
+Dec 15 01:15:33 fedora kernel: Restarting tasks: Done
+Dec 15 01:15:33 fedora kernel: efivarfs: resyncing variable state
+Dec 15 01:15:33 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 01:15:33 fedora kernel: random: crng reseeded on system resumption
+Dec 15 01:15:33 fedora kernel: PM: suspend exit
+Dec 15 01:15:33 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 01:15:33 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 01:15:33 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:15:33 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:15:33 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 01:15:33 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:15:33 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:15:33 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 01:15:33 fedora kernel: ata2.00: Entering active power mode
+Dec 15 01:15:34 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:15:34 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:15:34 fedora kernel: wlp1s0: authenticated
+Dec 15 01:15:34 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:15:34 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=1)
+Dec 15 01:15:35 fedora kernel: wlp1s0: associated
+Dec 15 01:15:35 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 01:15:42 fedora kernel: input: Meetion_ms1 Mouse as /devices/virtual/misc/uhid/0005:32C2:0012.0004/input/input34
+Dec 15 01:15:42 fedora kernel: input: Meetion_ms1 Keyboard as /devices/virtual/misc/uhid/0005:32C2:0012.0004/input/input35
+Dec 15 01:15:42 fedora kernel: hid-generic 0005:32C2:0012.0004: input,hidraw2: BLUETOOTH HID v1.00 Mouse [Meetion_ms1] on <REDACTED_MAC>
+Dec 15 01:15:45 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 01:15:45 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 01:15:45 fedora kernel: Filesystems sync: 0.255 seconds
+Dec 15 01:16:03 fedora kernel: Freezing user space processes
+Dec 15 01:16:03 fedora kernel: Freezing user space processes completed (elapsed 0.002 seconds)
+Dec 15 01:16:03 fedora kernel: OOM killer disabled.
+Dec 15 01:16:03 fedora kernel: Freezing remaining freezable tasks
+Dec 15 01:16:03 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Dec 15 01:16:03 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 01:16:03 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 01:16:03 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 01:16:03 fedora kernel: PM: suspend devices took 0.181 seconds
+Dec 15 01:16:03 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 01:16:03 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 01:16:03 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 01:16:03 fedora kernel: PM: resume devices took 0.158 seconds
+Dec 15 01:16:03 fedora kernel: OOM killer enabled.
+Dec 15 01:16:03 fedora kernel: Restarting tasks: Starting
+Dec 15 01:16:03 fedora kernel: Restarting tasks: Done
+Dec 15 01:16:03 fedora kernel: efivarfs: resyncing variable state
+Dec 15 01:16:03 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 01:16:03 fedora kernel: random: crng reseeded on system resumption
+Dec 15 01:16:03 fedora kernel: PM: suspend exit
+Dec 15 01:16:03 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 01:16:03 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 01:16:03 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:16:03 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:16:03 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 01:16:03 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:16:03 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:16:03 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 01:16:03 fedora kernel: ata2.00: Entering active power mode
+Dec 15 01:16:04 fedora kernel: input: Meetion_ms1 Mouse as /devices/virtual/misc/uhid/0005:32C2:0012.0005/input/input36
+Dec 15 01:16:04 fedora kernel: input: Meetion_ms1 Keyboard as /devices/virtual/misc/uhid/0005:32C2:0012.0005/input/input37
+Dec 15 01:16:04 fedora kernel: hid-generic 0005:32C2:0012.0005: input,hidraw2: BLUETOOTH HID v1.00 Mouse [Meetion_ms1] on <REDACTED_MAC>
+Dec 15 01:16:05 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:16:05 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:16:05 fedora kernel: wlp1s0: authenticated
+Dec 15 01:16:05 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:16:05 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=1)
+Dec 15 01:16:05 fedora kernel: wlp1s0: associated
+Dec 15 01:16:06 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 01:16:14 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 01:16:15 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 01:16:15 fedora kernel: Filesystems sync: 0.088 seconds
+Dec 15 01:16:37 fedora kernel: Freezing user space processes
+Dec 15 01:16:37 fedora kernel: Freezing user space processes completed (elapsed 0.002 seconds)
+Dec 15 01:16:37 fedora kernel: OOM killer disabled.
+Dec 15 01:16:37 fedora kernel: Freezing remaining freezable tasks
+Dec 15 01:16:37 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Dec 15 01:16:37 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 01:16:37 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 01:16:37 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 01:16:37 fedora kernel: PM: suspend devices took 0.180 seconds
+Dec 15 01:16:37 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 01:16:37 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 01:16:37 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 01:16:37 fedora kernel: PM: resume devices took 0.157 seconds
+Dec 15 01:16:37 fedora kernel: OOM killer enabled.
+Dec 15 01:16:37 fedora kernel: Restarting tasks: Starting
+Dec 15 01:16:37 fedora kernel: Restarting tasks: Done
+Dec 15 01:16:37 fedora kernel: efivarfs: resyncing variable state
+Dec 15 01:16:37 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 01:16:37 fedora kernel: random: crng reseeded on system resumption
+Dec 15 01:16:37 fedora kernel: PM: suspend exit
+Dec 15 01:16:37 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 01:16:37 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 01:16:37 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:16:37 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:16:37 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 01:16:37 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:16:37 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:16:37 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 01:16:37 fedora kernel: ata2.00: Entering active power mode
+Dec 15 01:16:38 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:16:38 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:16:38 fedora kernel: wlp1s0: authenticated
+Dec 15 01:16:38 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:16:38 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x411 status=0 aid=1)
+Dec 15 01:16:38 fedora kernel: wlp1s0: associated
+Dec 15 01:16:38 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 01:17:15 fedora kernel: input: Meetion_ms1 Mouse as /devices/virtual/misc/uhid/0005:32C2:0012.0006/input/input38
+Dec 15 01:17:15 fedora kernel: input: Meetion_ms1 Keyboard as /devices/virtual/misc/uhid/0005:32C2:0012.0006/input/input39
+Dec 15 01:17:15 fedora kernel: hid-generic 0005:32C2:0012.0006: input,hidraw2: BLUETOOTH HID v1.00 Mouse [Meetion_ms1] on <REDACTED_MAC>
+Dec 15 01:20:10 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 01:20:11 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 01:20:11 fedora kernel: Filesystems sync: 0.061 seconds
+Dec 15 01:20:12 fedora kernel: Freezing user space processes
+Dec 15 01:20:57 fedora kernel: Freezing user space processes completed (elapsed 0.002 seconds)
+Dec 15 01:20:57 fedora kernel: OOM killer disabled.
+Dec 15 01:20:57 fedora kernel: Freezing remaining freezable tasks
+Dec 15 01:20:57 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Dec 15 01:20:57 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 01:20:57 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 01:20:57 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 01:20:57 fedora kernel: PM: suspend devices took 0.397 seconds
+Dec 15 01:20:57 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 01:20:57 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 01:20:57 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 01:20:57 fedora kernel: PM: resume devices took 0.148 seconds
+Dec 15 01:20:57 fedora kernel: OOM killer enabled.
+Dec 15 01:20:57 fedora kernel: Restarting tasks: Starting
+Dec 15 01:20:57 fedora kernel: Restarting tasks: Done
+Dec 15 01:20:57 fedora kernel: efivarfs: resyncing variable state
+Dec 15 01:20:57 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 01:20:57 fedora kernel: random: crng reseeded on system resumption
+Dec 15 01:20:57 fedora kernel: PM: suspend exit
+Dec 15 01:20:57 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 01:20:57 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 01:20:57 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:20:57 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:20:57 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 01:20:57 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:20:57 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:20:57 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 01:20:57 fedora kernel: ata2.00: Entering active power mode
+Dec 15 01:20:58 fedora kernel: usb 1-4: reset full-speed USB device number 3 using xhci_hcd
+Dec 15 01:20:58 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:20:58 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:20:58 fedora kernel: wlp1s0: authenticated
+Dec 15 01:20:58 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:20:58 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x411 status=0 aid=1)
+Dec 15 01:20:58 fedora kernel: wlp1s0: associated
+Dec 15 01:20:58 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 01:21:42 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 01:21:43 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:21:43 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:21:43 fedora kernel: wlp1s0: authenticated
+Dec 15 01:21:43 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:21:43 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x411 status=0 aid=1)
+Dec 15 01:21:43 fedora kernel: wlp1s0: associated
+Dec 15 01:21:47 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 01:21:48 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 01:21:48 fedora kernel: Filesystems sync: 0.094 seconds
+Dec 15 01:21:57 fedora kernel: Freezing user space processes
+Dec 15 01:21:57 fedora kernel: Freezing user space processes completed (elapsed 0.002 seconds)
+Dec 15 01:21:57 fedora kernel: OOM killer disabled.
+Dec 15 01:21:57 fedora kernel: Freezing remaining freezable tasks
+Dec 15 01:21:57 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Dec 15 01:21:57 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 01:21:57 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 01:21:57 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 01:21:57 fedora kernel: PM: suspend devices took 0.113 seconds
+Dec 15 01:21:57 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 01:21:57 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 01:21:57 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 01:21:57 fedora kernel: PM: resume devices took 0.147 seconds
+Dec 15 01:21:57 fedora kernel: OOM killer enabled.
+Dec 15 01:21:57 fedora kernel: Restarting tasks: Starting
+Dec 15 01:21:57 fedora kernel: Restarting tasks: Done
+Dec 15 01:21:57 fedora kernel: efivarfs: resyncing variable state
+Dec 15 01:21:57 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 01:21:57 fedora kernel: random: crng reseeded on system resumption
+Dec 15 01:21:57 fedora kernel: PM: suspend exit
+Dec 15 01:21:57 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 01:21:57 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 01:21:57 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:21:57 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:21:57 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 01:21:57 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:21:57 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:21:57 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 01:21:57 fedora kernel: ata2.00: Entering active power mode
+Dec 15 01:21:58 fedora kernel: usb 1-4: reset full-speed USB device number 3 using xhci_hcd
+Dec 15 01:21:59 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:21:59 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:21:59 fedora kernel: wlp1s0: authenticated
+Dec 15 01:21:59 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:21:59 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x411 status=0 aid=1)
+Dec 15 01:21:59 fedora kernel: wlp1s0: associated
+Dec 15 01:22:39 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 01:22:39 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:22:39 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:22:39 fedora kernel: wlp1s0: authenticated
+Dec 15 01:22:39 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:22:39 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=1)
+Dec 15 01:22:39 fedora kernel: wlp1s0: associated
+Dec 15 01:22:39 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 01:28:31 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 01:28:32 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 01:28:32 fedora kernel: Filesystems sync: 0.133 seconds
+Dec 15 01:42:16 fedora kernel: Freezing user space processes
+Dec 15 01:42:16 fedora kernel: Freezing user space processes completed (elapsed 0.003 seconds)
+Dec 15 01:42:16 fedora kernel: OOM killer disabled.
+Dec 15 01:42:16 fedora kernel: Freezing remaining freezable tasks
+Dec 15 01:42:16 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.002 seconds)
+Dec 15 01:42:16 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 01:42:16 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 01:42:16 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 01:42:16 fedora kernel: PM: suspend devices took 0.054 seconds
+Dec 15 01:42:16 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 01:42:16 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 01:42:16 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 01:42:16 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 01:42:16 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 01:42:16 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:42:16 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:42:16 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 01:42:16 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 01:42:16 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 01:42:16 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 01:42:16 fedora kernel: ata2.00: Entering active power mode
+Dec 15 01:42:16 fedora kernel: PM: resume devices took 0.660 seconds
+Dec 15 01:42:16 fedora kernel: OOM killer enabled.
+Dec 15 01:42:16 fedora kernel: Restarting tasks: Starting
+Dec 15 01:42:16 fedora kernel: Restarting tasks: Done
+Dec 15 01:42:16 fedora kernel: efivarfs: resyncing variable state
+Dec 15 01:42:16 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 01:42:16 fedora kernel: random: crng reseeded on system resumption
+Dec 15 01:42:17 fedora kernel: PM: suspend exit
+Dec 15 01:42:17 fedora kernel: usb 1-4: reset full-speed USB device number 3 using xhci_hcd
+Dec 15 01:42:20 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 01:42:20 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 01:42:20 fedora kernel: wlp1s0: authenticated
+Dec 15 01:42:20 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 01:42:21 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=1)
+Dec 15 01:42:21 fedora kernel: wlp1s0: associated
+Dec 15 01:42:21 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 02:40:48 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 02:40:50 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 02:40:50 fedora kernel: Filesystems sync: 0.225 seconds
+Dec 15 08:55:50 fedora kernel: Freezing user space processes
+Dec 15 08:55:50 fedora kernel: Freezing user space processes completed (elapsed 0.003 seconds)
+Dec 15 08:55:50 fedora kernel: OOM killer disabled.
+Dec 15 08:55:50 fedora kernel: Freezing remaining freezable tasks
+Dec 15 08:55:50 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.002 seconds)
+Dec 15 08:55:50 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 08:55:50 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 08:55:50 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 08:55:50 fedora kernel: PM: suspend devices took 0.115 seconds
+Dec 15 08:55:50 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 08:55:50 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 08:55:50 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 08:55:50 fedora kernel: PM: resume devices took 0.147 seconds
+Dec 15 08:55:50 fedora kernel: OOM killer enabled.
+Dec 15 08:55:50 fedora kernel: Restarting tasks: Starting
+Dec 15 08:55:50 fedora kernel: Restarting tasks: Done
+Dec 15 08:55:50 fedora kernel: efivarfs: resyncing variable state
+Dec 15 08:55:50 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 08:55:50 fedora kernel: random: crng reseeded on system resumption
+Dec 15 08:55:50 fedora kernel: PM: suspend exit
+Dec 15 08:55:50 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 08:55:50 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 08:55:50 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 08:55:50 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 08:55:50 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 08:55:50 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 08:55:50 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 08:55:50 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 08:55:50 fedora kernel: ata2.00: Entering active power mode
+Dec 15 08:55:51 fedora kernel: usb 1-4: reset full-speed USB device number 3 using xhci_hcd
+Dec 15 08:55:54 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 08:55:54 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 08:55:54 fedora kernel: wlp1s0: authenticated
+Dec 15 08:55:54 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 08:55:54 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=3)
+Dec 15 08:55:54 fedora kernel: wlp1s0: associated
+Dec 15 08:55:54 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 08:56:19 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 08:56:20 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 08:56:20 fedora kernel: Filesystems sync: 0.325 seconds
+Dec 15 08:56:39 fedora kernel: Freezing user space processes
+Dec 15 08:56:39 fedora kernel: Freezing user space processes completed (elapsed 0.003 seconds)
+Dec 15 08:56:39 fedora kernel: OOM killer disabled.
+Dec 15 08:56:39 fedora kernel: Freezing remaining freezable tasks
+Dec 15 08:56:39 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.002 seconds)
+Dec 15 08:56:39 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 08:56:39 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 08:56:39 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 08:56:39 fedora kernel: PM: suspend devices took 0.114 seconds
+Dec 15 08:56:39 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 08:56:39 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 08:56:39 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 08:56:39 fedora kernel: PM: resume devices took 0.149 seconds
+Dec 15 08:56:39 fedora kernel: OOM killer enabled.
+Dec 15 08:56:39 fedora kernel: Restarting tasks: Starting
+Dec 15 08:56:39 fedora kernel: Restarting tasks: Done
+Dec 15 08:56:39 fedora kernel: efivarfs: resyncing variable state
+Dec 15 08:56:39 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 08:56:39 fedora kernel: random: crng reseeded on system resumption
+Dec 15 08:56:39 fedora kernel: PM: suspend exit
+Dec 15 08:56:39 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 08:56:39 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 08:56:39 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 08:56:39 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 08:56:39 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 08:56:39 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 08:56:39 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 08:56:39 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 08:56:39 fedora kernel: ata2.00: Entering active power mode
+Dec 15 08:56:41 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 08:56:41 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 08:56:41 fedora kernel: wlp1s0: authenticated
+Dec 15 08:56:41 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 08:56:41 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=3)
+Dec 15 08:56:41 fedora kernel: wlp1s0: associated
+Dec 15 08:56:41 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 08:57:08 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 08:57:09 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 08:57:09 fedora kernel: Filesystems sync: 0.181 seconds
+Dec 15 09:08:07 fedora kernel: Freezing user space processes
+Dec 15 09:08:07 fedora kernel: Freezing user space processes completed (elapsed 0.003 seconds)
+Dec 15 09:08:07 fedora kernel: OOM killer disabled.
+Dec 15 09:08:07 fedora kernel: Freezing remaining freezable tasks
+Dec 15 09:08:07 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Dec 15 09:08:07 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 09:08:07 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 09:08:07 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 09:08:07 fedora kernel: PM: suspend devices took 0.115 seconds
+Dec 15 09:08:07 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 09:08:07 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 09:08:07 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 09:08:07 fedora kernel: PM: resume devices took 0.149 seconds
+Dec 15 09:08:07 fedora kernel: OOM killer enabled.
+Dec 15 09:08:07 fedora kernel: Restarting tasks: Starting
+Dec 15 09:08:07 fedora kernel: Restarting tasks: Done
+Dec 15 09:08:07 fedora kernel: efivarfs: resyncing variable state
+Dec 15 09:08:07 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 09:08:07 fedora kernel: random: crng reseeded on system resumption
+Dec 15 09:08:07 fedora kernel: PM: suspend exit
+Dec 15 09:08:07 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 09:08:07 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 09:08:07 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 09:08:07 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 09:08:07 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 09:08:07 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 09:08:07 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 09:08:07 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 09:08:07 fedora kernel: ata2.00: Entering active power mode
+Dec 15 09:08:11 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 09:08:11 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 09:08:11 fedora kernel: wlp1s0: authenticated
+Dec 15 09:08:11 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 09:08:11 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=3)
+Dec 15 09:08:11 fedora kernel: wlp1s0: associated
+Dec 15 09:08:11 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>
+Dec 15 09:09:19 fedora kernel: wlp1s0: deauthenticating from <REDACTED_MAC> by local choice (Reason: 3=DEAUTH_LEAVING)
+Dec 15 09:09:21 fedora kernel: PM: suspend entry (s2idle)
+Dec 15 09:09:21 fedora kernel: Filesystems sync: 0.176 seconds
+Dec 15 09:09:21 fedora kernel: Freezing user space processes
+Dec 15 10:23:16 fedora kernel: Freezing user space processes completed (elapsed 0.003 seconds)
+Dec 15 10:23:16 fedora kernel: OOM killer disabled.
+Dec 15 10:23:16 fedora kernel: Freezing remaining freezable tasks
+Dec 15 10:23:16 fedora kernel: Freezing remaining freezable tasks completed (elapsed 0.002 seconds)
+Dec 15 10:23:16 fedora kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Dec 15 10:23:16 fedora kernel: sd 1:0:0:0: [sda] Synchronizing SCSI cache
+Dec 15 10:23:16 fedora kernel: ata2.00: Entering standby power mode
+Dec 15 10:23:16 fedora kernel: PM: suspend devices took 0.112 seconds
+Dec 15 10:23:16 fedora kernel: ACPI: EC: interrupt blocked
+Dec 15 10:23:16 fedora kernel: ACPI: EC: interrupt unblocked
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: [drm] PCIE GART of 1024M enabled.
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: [drm] PTB located at 0x000000F41FC00000
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: SMU is resuming...
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: dpm has been disabled
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: SMU is resumed successfully!
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring gfx uses VM inv eng 0 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.0 uses VM inv eng 5 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.0 uses VM inv eng 6 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.2.1 uses VM inv eng 9 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring comp_1.3.1 uses VM inv eng 10 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring kiq_0.2.1.0 uses VM inv eng 11 on hub 0
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring sdma0 uses VM inv eng 0 on hub 8
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring vcn_dec uses VM inv eng 1 on hub 8
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc0 uses VM inv eng 4 on hub 8
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring vcn_enc1 uses VM inv eng 5 on hub 8
+Dec 15 10:23:16 fedora kernel: amdgpu 0000:02:00.0: ring jpeg_dec uses VM inv eng 6 on hub 8
+Dec 15 10:23:16 fedora kernel: PM: resume devices took 0.148 seconds
+Dec 15 10:23:16 fedora kernel: OOM killer enabled.
+Dec 15 10:23:16 fedora kernel: Restarting tasks: Starting
+Dec 15 10:23:16 fedora kernel: Restarting tasks: Done
+Dec 15 10:23:16 fedora kernel: efivarfs: resyncing variable state
+Dec 15 10:23:16 fedora kernel: efivarfs: finished resyncing variable state
+Dec 15 10:23:16 fedora kernel: random: crng reseeded on system resumption
+Dec 15 10:23:16 fedora kernel: PM: suspend exit
+Dec 15 10:23:16 fedora kernel: ata1: SATA link down (SStatus 0 SControl 300)
+Dec 15 10:23:16 fedora kernel: ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+Dec 15 10:23:16 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 10:23:16 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 10:23:16 fedora kernel: sd 1:0:0:0: [sda] Starting disk
+Dec 15 10:23:16 fedora kernel: ata2.00: ACPI cmd f5/<REDACTED_MAC>(SECURITY FREEZE LOCK) filtered out
+Dec 15 10:23:16 fedora kernel: ata2.00: supports DRM functions and may not be fully accessible
+Dec 15 10:23:16 fedora kernel: ata2.00: configured for UDMA/133
+Dec 15 10:23:16 fedora kernel: ata2.00: Entering active power mode
+Dec 15 10:23:20 fedora kernel: wlp1s0: authenticate with <REDACTED_MAC> (local address=<REDACTED_MAC>)
+Dec 15 10:23:20 fedora kernel: wlp1s0: send auth to <REDACTED_MAC> (try 1/3)
+Dec 15 10:23:20 fedora kernel: wlp1s0: authenticated
+Dec 15 10:23:20 fedora kernel: wlp1s0: associate with <REDACTED_MAC> (try 1/3)
+Dec 15 10:23:20 fedora kernel: wlp1s0: RX AssocResp from <REDACTED_MAC> (capab=0x401 status=0 aid=3)
+Dec 15 10:23:20 fedora kernel: wlp1s0: associated
+Dec 15 10:23:20 fedora kernel: wlp1s0: Limiting TX power to 30 (30 - 0) dBm as advertised by <REDACTED_MAC>

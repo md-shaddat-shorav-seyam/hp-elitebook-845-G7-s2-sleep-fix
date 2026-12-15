@@ -1,0 +1,9 @@
+Device	S-state	  Status   Sysfs node
+GP12	  S5	*disabled
+BUSA	  S4	*enabled   pci:0000:00:08.1
+HDAU	  S0	*disabled  pci:0000:02:00.1
+XHC0	  S0	*enabled   pci:0000:02:00.3
+XHC1	  S0	*enabled   pci:0000:02:00.4
+ACP	  S0	*disabled  pci:0000:02:00.5
+HDEF	  S0	*disabled  pci:0000:02:00.6
+HST1	  S5	*disabled
