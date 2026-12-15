@@ -1,0 +1,56 @@
+
+; Copyright (C) 2026 HP Development Company. L.P.  All Rights Reserved.
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Provider    = %Provider%
+Class       = Firmware
+ClassGuid   = {f2e7dd72-6468-4e36-b6f1-6488f42c1b52}
+DriverVer   = 06/08/2026,1.25.0.0
+CatalogFile = S77_01250000.cat
+PnpLockdown = 1
+
+[Manufacturer]
+%MfgName% = Firmware,NTx86.10.0...17134,NTamd64.10.0...17134,NTarm.10.0...17134
+
+[Firmware.NTx86.10.0...17134]
+%FirmwareDesc% = Firmware_Install,UEFI\RES_{f760e3f2-8470-494f-a03c-e5948e9187dd}
+
+[Firmware.NTamd64.10.0...17134]
+%FirmwareDesc% = Firmware_Install,UEFI\RES_{f760e3f2-8470-494f-a03c-e5948e9187dd}
+
+[Firmware.NTarm.10.0...17134]
+%FirmwareDesc% = Firmware_Install,UEFI\RES_{f760e3f2-8470-494f-a03c-e5948e9187dd}
+
+[Firmware_Install.NT]
+CopyFiles = Firmware_CopyFiles
+
+[Firmware_CopyFiles]
+S77_01250000.bin
+
+[Firmware_Install.NT.Hw]
+AddReg = Firmware_AddReg
+
+[Firmware_AddReg]
+HKR,,FirmwareId,,{f760e3f2-8470-494f-a03c-e5948e9187dd}
+HKR,,FirmwareVersion,%REG_DWORD%,0x01190000
+HKR,,FirmwareFilename,,%13%\S77_01250000.bin
+
+[SourceDisksNames]
+1 = %DiskName%
+
+[SourceDisksFiles]
+S77_01250000.bin = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[Strings]
+; localizable
+Provider     = "HP Inc."
+MfgName      = "HP Inc."
+FirmwareDesc = "HP S77 System Firmware"
+DiskName     = "Firmware Update"
+
+; non-localizable
+REG_DWORD     = 0x00010001

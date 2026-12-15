@@ -1,0 +1,452 @@
+			Revision History
+			S77 ROM Family
+
+Models Supported:
+HP EliteBook 835 G7 Notebook PC
+HP EliteBook 845 G7 Notebook PC
+HP EliteBook 855 G7 Notebook PC
+
+Version 01.25.00
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.43.00
+
+Fixes:
+- General Bug Fixes
+
+PCR0(TPM2.0 SHA256) = 3DDD02EE1DCFB5F6B8BC586D04DB56EC182FDC3020F2900B4F5AEF033707A17D
+============================================================================================================
+
+Version 01.24.02
+Enhancements:
+- Adds a new ownership state for 2023 Secure Boot certificates to track whether certificate settings use Microsoft defaults or have been modified by the user. If certificates are modified (added, disabled, or cleared), HP BIOS claims ownership of the policies to prevent Secure Boot changes when the system restarts.
+- Updates the system with the latest 2023 UEFI security certificates.
+- Adds support for Windows driver installation using DIRID 13.
+
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.43.00
+
+Fixes:
+- Fixes issues to enhance overall system performance and reliability.
+
+PCR0(TPM2.0 SHA256) = 6C9F7FEE2919F73BE9B660C1282226FE513D58FAE35281A45D78BF05AF8E9D0E
+============================================================================================================
+
+Version 01.23.00
+Enhancements:
+- Updates the Absolute Persistence Module.
+
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.43.00
+
+Fixes:
+- General bug fixes.
+
+PCR0(TPM2.0 SHA256) = 017CBE8E5F5E41BA1B92F9466E59E69D8F6475021A63110D1B8C03F7E6422E56
+============================================================================================================
+
+
+Version 01.22.00
+Enhancements:
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.43.00
+
+Fixes:
+
+
+PCR0(TPM2.0 SHA256) = abe02cd4ba77175d44e810361aff2f4f40c43b317643469b6c9a310ca92f7d2b
+============================================================================================================
+
+Version 01.21.00
+Enhancements:
+- Addresses security vulnerabilities CVE-2023-6215, CVE-2024-24853, CVE-2024-24968, and CVE-2024-36347.
+
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.43.00
+
+Fixes:
+
+
+PCR0(TPM2.0 SHA256) = 5f0cd8038407b3c603fc86df9679777ee983c78b61f30910b60b937ef2f6b203
+============================================================================================================
+
+
+Version 01.20.00
+Enhancements:
+- Addresses security vulnerabilities CVE-2021-39301, CVE-2024-0179, and CVE-2024-21925.
+
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.42.00
+
+Fixes:
+
+
+PCR0(TPM2.0 SHA256) = 1e5ba89967382ea5dbe4192e55966dd7333d8e557917d12595c44824f7c2e2e6
+============================================================================================================
+
+
+Version 01.19.00
+Enhancements:
+- Add Enhanced Sign-in Security support for fingerprint reader and IR camera 
+
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.42.00
+
+Fixes:
+
+
+PCR0(TPM2.0 SHA256) = e9000c0b4d698a7f7955a0ecd553175a33cf818d3ed11ab667cb4673e981e75f
+============================================================================================================
+
+
+Version 01.18.01
+Enhancements:
+- Enhancement to support Smart Discharge by updated to v2.2
+- Enhancement to address security vulnerabilities CVE-2023-45229, CVE-2023-45230, CVE-2023-45231, CVE-2023-45232, CVE-2023-45233, CVE-2023-45234, CVE-2023-45235, CVE-2023-45236, CVE-2023-45237
+- Enhancement to address security vulnerabilities CVE-2024-5477
+
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.42.00
+
+Fixes:
+- Fixed system will random hard hangs and reboot.
+
+PCR0(TPM2.0 SHA256) = 27bee60b5a3a4e5c931fb86df70170ffa8cc1518ad75cadf0fc0913759af9b98
+============================================================================================================
+
+
+Version 01.17.01
+Enhancements:
+- Addresses security vulnerabilities CVE-2023-20577 and CVE-2022-23829.
+- Adds the SPI support list for ROM Protection.
+
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.24.0.17.10.Mar 19 2024.02:19:42
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.40.00
+
+Fixes:
+- Fixes an issue where the BIOS restarts continuously when the Wi-Fi/IPv4/IPv6 boot store is duplicated.
+
+PCR0(TPM2.0 SHA256) = 205f2d1734276af56fa65506be5123741cb81a58d53bbed518a8a382181a31b1
+============================================================================================================
+
+
+Version 01.16.00
+Enhancements:
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.13.0.0.0.Jul 13 2020.23:23:37
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.3F.00
+
+Fixes:
+- Fixes an issue where the incorrect characters are generated when the internal keyboard is used.
+
+PCR0(TPM2.0 SHA256) = 07ccc359ec8c477ca02ecfab54fd719cdb918922b47cd8fb876b65e825a0e6fe
+============================================================================================================
+
+
+Version 01.15.00
+Enhancements:
+- Provides support for the 5.15-5.35 GHz band.
+- Provides support for the SMBIOS type1 version string for db addition.
+- Enhances secure boot keys protection.
+
+- Includes the following firmware:
+AMD GOP EFI Driver, version 2.13.0.0.0.Jul 13 2020.23:23:37
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.1.0
+EC/SIO Firmware, version 07.3E.00
+
+Fixes:
+- Fixes an issue where Power-On Authentication using the fingerprint reader does not function properly.
+- Fixes issue that occurs after the EBAM and BIOS admin passwords are set where flashing the BIOS with the correct password causes the Firmware Update and Recovery Utility interface to display the message, Incorrect password was entered.
+- Fixes issue that occurs after the BIOS Administrator Password with is set with EBAM where the system cannot to create a POST Power-On Password after Create POST Power-On Password is selected and the pin provided by the Phone App is entered.
+- Fixes an infrequent issue where the system connected to a dock cannot detect an external monitor connected to the dock.
+
+PCR0(TPM2.0 SHA256) = 478d544d436cadcd37bbaa150ba9c19ea3bdb5e7ab0ab7f1a89dcc1e7a56d609
+------------------------------------------------------------------------------------------------------
+
+
+Version 01.14.20
+Enhancements:
+- Provides the updated BIOS. NOTE: HP strongly recommends updating the system BIOS to address a potential issue with HP Sure Start that can cause some devices to enter into an unrecoverable state.
+
+- Includes the following firmware and drivers:
+AMD GOP EFI Driver, version 2.13.0.0.0.Jul 13 2020.23:23:37
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.0.0
+EC/SIO Firmware, version 07.3E.00
+
+Fixes:
+
+PCR0(TPM2.0 SHA256) = a668f320b602696a43bfc70a6606ca2240eeec1b072aa8e890a660928d667be8
+------------------------------------------------------------------------------------------------------
+
+
+Version 01.14.00
+Enhancements:
+- Includes the following firmware:	
+AMD GOP EFI Driver, version 2.13.0.0.0.Jul 13 2020.23:23:37
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 2.0.0
+EC/SIO Firmware, version 07.3E.00
+
+Fixes:
+- Fixes an issue where the battery does not recharge correctly when the Maximize my battery health option is set.
+
+PCR0(TPM2.0 SHA256) = 19b39f43eeba7fc21a406334edecb1f5856f4644a29a5b7cf40e9be22a93baac
+------------------------------------------------------------------------------------------------------
+
+
+Version 01.13.00
+Enhancements:
+- Addresses security vulnerabilities CVE-2022-3602 and CVE-2022-3786.
+- Addresses security vulnerabilities CVE-2021-26354, CVE-2021-26365, CVE-2021-26392, CVE-2021-26393, CVE-2021-46749, CVE-2021-46753, CVE-2021-46755, CVE-2021-46759, and CVE-2021-46773.
+- Includes the following firmware:	
+AMD GOP EFI Driver, version 2.13.0.0.0.Jul 13 2020.23:23:37
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 1.7.0
+EC/SIO Firmware, version 07.3C.00
+
+Fixes:
+- Fixes issue where a POST Power-On Password cannot be set after a BIOS Administrator Password  is set in Enhanced BIOS Authentication Mode.
+
+PCR0(TPM2.0 SHA256) = c96202a8aa3be17ff7c8baed60b671aa0d65958ac99408880707b575557f8f51
+------------------------------------------------------------------------------------------------------
+
+
+Version 01.12.00
+Enhancements:
+- Enhancement to address security vulnerabilities CVE-2022-27541 
+- Enhancement to address security vulnerabilities CVE-2022-43778 
+- Enhancement to address security vulnerabilities CVE-2022-27539 
+- Includes the following firmware:	
+AMD GOP EFI Driver, version 2.13.0.0.0.Jul 13 2020.23:23:37
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 1.7.0
+EC/SIO Firmware, version 07.3C.00
+
+Fixes:
+- Fixes up an issue where the system can't be charged by USB-C LG Monitor 35BN75C-B. 
+- Fixed up system cannot power on with individual type-c adaptor.
+- Fixes issue where  BIOS Administrator password/Power on password can be accepted when the password length is less than Password Minimum Length.
+- Fixes up an issue where the system can't be charged by HP USB-C/A Dock G2, HP USB-C Dock G5 and HP Docking Station.
+
+PCR0(TPM2.0 SHA256) = 88b18b4c5b85142653bfc64d47959286b046d6140b65a55daea580fc5babc7e6
+------------------------------------------------------------------------------------------------------
+
+
+Version 01.11.00
+Enhancements:
+- Enhancement to address security vulnerabilities CVE-2021-26316, CVE-2021-26346, CVE-2020-12930, CVE-2020-12931, CVE-2021-26391, CVE-2021-26392, CVE-2021-26393.
+- Enhancement the stability of Camera firmware updating
+- Enhancement to address security vulnerabilities CVE-2022-27541.
+- Enhancement to address security vulnerabilities CVE-2022-27538.
+- Includes the following firmware:	
+AMD GOP EFI Driver, version 2.13.0.0.0.Jul 13 2020.23:23:37
+AMD Legacy vBIOS, version VER017.010.000.031.000000
+Cypress Power Delivery (PD) Firmware, version 1.6.0
+EC/SIO Firmware, version 07.3A.00
+
+Fixes:
+- Fixes an issue that battery heart icon doesn't apear when Smart charging in Windows 11 is enabled.
+
+PCR0(TPM2.0 SHA256) = cecb20c27277aca79e1c1b2b370847d0981a51a0ee1ace816d542820c9e7814d
+------------------------------------------------------------------------------------------------------
+
+
+Version 01.10.00
+Enhancements:
+- Enhanced camera auto exposure algorithm.
+- Enhancement to Sure Admin security improvement to bind QR-code metadata to Sure Admin PIN for local administration.
+- Enhancement to improve connection stability when running HP Sure Recover.
+- Enhancement to address security vulnerabilities CVE-2022-31644, CVE-2022-31645, CVE-2022-31646, CVE-2022-27537.
+- Enhancement to address security vulnerabilities CVE-2022-31640, CVE-2022-31641, CVE-2022-31642.
+- Enhancement to address security vulnerabilities CVE-2022-31635, CVE-2022-31636, CVE-2022-31637, CVE-2022-31638, CVE-2022-31639.
+- Enhancement to dynamic adjustment of battery charge level based on usage pattern to improve battery health.
+- Includes the following firmware:	
+AMD GOP EFI Driver, version 2.10.0.0.0
+AMD Legacy vBIOS, version 58350.001
+Cypress Power Delivery (PD) Firmware, version 1.6.0
+EC/SIO Firmware, version 07.3A.00
+
+FIXES:  
+- Fixes an issue where  "HP will balance your battery health and battery duration [Enabled]" not shown completely
+- Fixes issue where system failure to boot on multiple boot entries with unique description.
+
+PCR0(TPM2.0 SHA256) = 1d51303375c41940f2c71c225aab429a9b8e0e5defa21f6f88d4a48857b61812
+
+
+Version 01.09.00
+ENHANCEMENTS:  
+Warning: The ACPBus driver must be updated to v.6.0.0.40 or newer before updating BIOS to v1.09.00 or later to avoid BSOD hang in Windows.
+- Enhancement to address security vulnerabilities CVE-2022-23924, CVE-2022-23925, CVE-2022-23926, CVE-2022-23927, CVE-2022-23928, CVE-2022-23929, CVE-2022-23930, CVE-2022-23931, CVE-2022-23932, CVE-2022-23933, CVE-2022-23934.
+- Enhancement to address security vulnerabilities CVE-2022-23953, CVE-2022-23954, CVE-2022-23955, CVE-2022-23956, CVE-2022-23957, CVE-2022-23958.
+- Adds a feature to control display of BIOS Admin login based on ""BIOS Administrator visible at power-on authentication"" when Enhanced BIOS Authentication Mode (EBAM) is set.
+- Enahancement the stability of camera shading, lest it shows purple/pink.
+- Enhancement to address security vulnerabilities CVE-2020-12930, CVE-2020-12931, CVE-2020-12944, CVE-2020-12946, CVE-2020-12951, CVE-2021-26312, CVE-2021-26361, CVE-2021-26362, CVE-2021-26363, CVE-2021-26364, CVE-2021-26366, CVE-2021-26367, CVE-2021-26368, CVE-2021-26369, CVE-2021-26373, CVE-2021-26376, CVE-2021-26381, CVE-2021-26386, CVE-2021-26388, CVE-2021-39298.
+- Includes the following firmware:	
+AMD GOP EFI Driver, version 2.10.0.0.0
+AMD Legacy vBIOS, version 58350.001
+Cypress Power Delivery (PD) Firmware, version 1.6.0
+EC/SIO Firmware, version 07.38.00
+
+FIXES:  
+- Fixes issue where system failure to boot after switching between two different saved bootstores."
+- Fixes an issue where Rear left usbA port (charging port) will not work from power on or reboot.
+- Fixes an issue where there is no PXE boot option when connect to HP Thunderbolt Dock G4.
+
+PCR0(TPM2.0 SHA256) = d4858f827880e45d92ff3bfafed7b6810061662942301bb946dc907a5c7d42f2
+
+
+Version 01.08.20
+ENHANCEMENTS:  
+- Enhancement to address security vulnerabilities CVE-2022-23924, CVE-2022-23925, CVE-2022-23926, CVE-2022-23927, CVE-2022-23928, CVE-2022-23929, CVE-2022-23930, CVE-2022-23931, CVE-2022-23932, CVE-2022-23933, CVE-2022-23934.
+- Enhancement to address security vulnerabilities CVE-2022-23953, CVE-2022-23954, CVE-2022-23955, CVE-2022-23956, CVE-2022-23957, CVE-2022-23958.
+- Includes the following firmware:	
+AMD GOP EFI Driver, version 2.10.0.0.0
+AMD Legacy vBIOS, version 58350.001
+Cypress Power Delivery (PD) Firmware, version 1.5.0
+EC/SIO Firmware, version 07.38.00
+
+FIXES:  
+- Fixes issue where system failure to boot after switching between two different saved bootstores.
+
+PCR0(TPM2.0 SHA256) = 13d0f9dc0f9eaa11114d71a1d201daa4c762918054248e9db477f4086576c274
+
+
+Version 01.08.00
+ENHANCEMENTS:  
+- Enhancement to address security vulnerabilities CVE-2021-39297, CVE-2021-39299, CVE-2021-39300, CVE-2021-39301. 
+
+This BIOS upgrade package also includes the following firmware versions:	
+AMD GOP EFI Driver, version 2.10.0.0.0
+AMD Legacy vBIOS, version 58350.001
+Cypress Power Delivery (PD) Firmware, version 1.5.0
+EC/SIO Firmware, version 07.38.00
+
+FIXES:  
+- Fixes an issue where system cannot be charging via HP Thunderbolt Dock G4r after plug-out AC adapter
+
+PCR0(TPM2.0 SHA256) = b209e3993aa6221fa0f019efe6014fe419cd4b7475c9f4395f42ce3d8403123d
+
+Version 01.07.00
+ENHANCEMENTS:  
+This BIOS upgrade package also includes the following firmware versions:	
+AMD GOP EFI Driver, version 2.10.0.0.0
+AMD Legacy vBIOS, version 58350.001
+Cypress Power Delivery (PD) Firmware, version 1.5.0
+EC/SIO Firmware, version 07.37.00
+-Updates AMD Renoir Agesa reference code to 1.0.0.6 PatchB.
+-Update Camera Firmware to improve user experience.
+-Enhancement to address security vulnerabilities CVE-2021-0091, CVE-2021-0156, CVE-2021-0157, CVE-2021-0158.
+-Update camera Firmware Management to enhance camera firmware flash stability
+
+FIXES:  
+- Fixes up an issue where the battery charge LED turns off after blinking AMBER-WHITE when battery depleted with AC connected
+- Fixes an issue where charge LED  from amber change to white when battery charging to 88%
+- Fixes an issue where can't adjust brightness by FN+F3/F4 when Privacy Panel brightness turned on in F10
+- Fixes up an issue where system in post phase shows "HP Endpoint Security Controller Problem" error intermittently.
+- Fixes issue where Remote HP PC Diagnostics Execution Physical Presence Interface continuous occur when some specific settings are applied at the same time.
+- Fixes issue where some F10 settings or help message display incomplete when change to non-English language.
+
+PCR0(TPM2.0 SHA256) = a7eaaadd21fd1842f9921a54927c37531eab16aecbf6e9dfb468e254b292ff19
+
+
+Version 01.06.00
+This BIOS upgrade package also includes the following firmware versions:
+EC/SIO Firmware, version 07.35.00
+Cypress Power Delivery (PD) Firmware, version 1.5.0
+AMD Legacy vBIOS, version 58350.001
+AMD GOP EFI Driver, version 2.10.0.0.0
+
+[Security]
+EntryME_PCR00=                                                                                              
+FullME_PCR00=b6a5a08e0892a916a6859cbce28f4cb78002bc501e0ef38aa11a6106b6257314
+
+FIXES: 
+- Fixes issue where some F10 settings or help message display incomplete when change to non-English language.
+- Fixes issue where Power On Password cannot be cleared after select 'Restore Security Settings to Factory Defaults' with Sure Admin enabled.
+- Fixes issue where an error message pops up (0x8007054F) while enable Power-On Authentication if user account name longer than 11 characters."
+- Fixes an issue where system unexpected enter Hibernate mode during AC unplug/plug.
+- Fixes an issue where HP SureView is on when set Force enable HP Sure View from Enable to Disable in F10.
+- Fixes an issue where Key combination "CTRL+ALT+Insert" does not work in Fn unlock mode.
+Enhancements: 
+- Update Realtek USB UEFI PXE driver to v2.035 for stability/compatibility enhancement.
+- Behavior change for system battery icon to show 100% instead of 80% when battery is fully charged to align with industry battery behavior expectations when using F10 setting for “Maximize My Battery Health”.
+- Update new camera FW to improve user experience
+
+
+Version 01.05.00
+FIXES: 
+- Fixes an issue where keyboard backlight doesn't turn on if press any key to bring system resume from modern stanby mode.
+- Fixes an issue where the keyboard Fn key LED doesn't trun off  when system in shut down state. 
+- Fixes an issue where USB-C G5 Network don't work after BIOS update.
+- Fixes issue where Security Device Error message unexpected pop out after enable Power-on Password.
+- Adds a feature ""IPv6 during UEFI Boot"" in F10 setup interface where user has ability to disable IPv6 during preboot phase."
+- Fixes an issue where user pressed esc than fn key, the icons on desktop can't drag.
+- Fixes an issue where keyboard lost fnction randomly.
+- Fixes an issue where fan doesn't spin when CPU temperature increase above certain degree in DC mode after system under modern standby mode.
+- Fixes an issue where the system can't be charged via HP USB-C Dock G5 and HP USB-C/A Dock G2. 
+- Fixes an issue where Boot order still shows the IPv4 NIC boot option in F10 when disabling Network (PXE) Boot option.
+Enhancements: 
+- Updates AMD Renoir Agesa reference code to 1.0.0.6.
+- Support camera and clickpad firmware update by windows update.
+- Updates AMD Renoir Agesa reference code to 1.0.0.6 patchA.
+- Add support for K38295WW Managed USB-C to Ethernet Adapter on AMD Platforms.
+- Updates PD firmware version to 1.5.
+- Adds camera firmware update capability on new supported camera devices (VID/PID: 30C9/0046 and VID/PID: 0408/5378).
+
+
+Version 01.03.01
+FIXES: 
+- Fixes an issue where unit cannot recognize storage(3F0) or display abnormal after timeout into Modern Standby with Micron 256GB SSD.
+- Fixes issue where system failure to restore Replicated Setup if HP Thunderbolt Dock G2 is attached in system.
+- Fixes issue where Computrace measures object in PRC04 when Absolute Persistence Module is permanently disabled in system.
+Enhancements: 
+- Update Camera firmware to enhance image quality.
+- Update HP Sure Run Agent to v3.1.12.9662 for compatibility and stability enhancement.
+- Critical Security Update.
+- Update Type-C Firmware to v1.3.
+
+
+Version 01.02.03
+FIXES: 
+- Fixes an issue where hibernating triggers BitLocker recovery every single time when unit resume from S4 (Hibernation).   
+    
+    
+Version 01.01.02    
+FIXES: 
+- Fixes an issue where the battery report does not display the full charge capacity, design capacity, and cycle count correctly.  
+
+
+Version 01.01.02            
+- Initial release
+
+            
